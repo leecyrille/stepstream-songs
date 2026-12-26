@@ -34,3 +34,6 @@ what, and keeps the game's repository small.
 StepStream's release build takes the `StepStream Song Pack` folder from the main branch, so what is here
 goes into the next release. Keep the folder names: players' scores are stored by them. Every song needs
 a .ssc and a .ogg.
+
+The `#STEPSTREAMLYRICS` tag near the top of a .ssc says whether the song has words (`YES` or `NO`).
+StepStream keeps songs with words out of its menu music. Other games skip the tag.
