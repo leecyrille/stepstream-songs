@@ -97,6 +97,12 @@
 448.000=Hold on,
 456.000=Last wall,
 472.000=Arrival;
+#STEPSTREAMPRESETS:128.000=Train,
+160.000=,
+256.000=Train tunnel,
+288.000=Train,
+320.000=,
+456.000=Train;
 
 #NOTEDATA:;
 #STEPSTYPE:dance-single;
