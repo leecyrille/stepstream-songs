@@ -19,9 +19,9 @@ StepMania, ITGmania and OutFox: put the `StepStream Song Pack` folder in your `S
 
 ## You're welcome to use them
 
-Play them, share them, edit them, and use them in your videos and your own games. Please credit
-"PactoTech. Made with Suno." Ask first if you want to sell them, alone or as part of something else,
-and don't use the music to train AI. The [licence](StepStream%20Song%20Pack/LICENSE.txt) has the details.
+Play them, share them, edit them, use them in your videos and your own games, and sell them. You don't
+need to ask, just give credit: "PactoTech. Made with Suno." The one thing Suno's terms rule out is using
+the music to train AI. The [licence](StepStream%20Song%20Pack/LICENSE.txt) has the details.
 
 ## Why they have their own repository
 

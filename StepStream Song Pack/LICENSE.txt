@@ -32,21 +32,19 @@ The music and pictures
 The audio and picture files are not under the MIT licence. PactoTech allows
 the following, as far as the rights in them are PactoTech's to give.
 
-You may, for free:
+You may, for free and without asking:
 - Play the songs, in StepStream or any other game, at home or on a public
   machine.
 - Copy the audio and picture files, change them, and pass them on, changed or
   not, with this file. You may put them with your own steps.
-- Use them, changed or not, in your own games.
+- Use them, changed or not, in your own games, free or paid.
+- Sell them, changed or not, alone or as part of something else.
 - Record, stream and post videos with these songs, and earn money from those
   videos.
 
-When you pass the songs on or use them in a game, or where a video has a
-description, please credit: "PactoTech. Made with Suno." If you changed a
-song, say so.
-
-Ask first if you want to:
-- Sell the songs, alone or as part of something else, such as a paid game.
+You must give credit when you pass the songs on, sell them or use them in a
+game, and where a video has a description: "PactoTech. Made with Suno." If you
+changed a song, say so.
 
 You may not:
 - Say that you made the original music.
