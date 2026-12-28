@@ -1,0 +1,57 @@
+# Keeps the download at
+#   https://github.com/leecyrille/stepstream-songs/releases/download/song-pack/StepStream-Song-Pack.zip
+# the same as the main branch. The website and the README link to it, so keep the tag and the file name.
+name: Song pack
+
+on:
+  push:
+    branches: [main]
+    paths: ["StepStream Song Pack/**", ".github/workflows/song-pack.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Two pushes in a row: the older one is dropped, so the newest songs always win.
+concurrency:
+  group: song-pack
+  cancel-in-progress: true
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PACK: StepStream Song Pack
+      ZIP: StepStream-Song-Pack.zip
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check that every song is complete
+        run: |
+          test -f "$PACK/LICENSE.txt"
+          for song in "$PACK"/*/; do
+            for kind in ssc ogg; do
+              compgen -G "$song*.$kind" > /dev/null || { echo "no .$kind file in $song" >&2; exit 1; }
+            done
+          done
+
+      - name: Zip the pack
+        run: |
+          zip -r -X -q "$ZIP" "$PACK"
+          unzip -t -q "$ZIP"
+
+      - name: Put it on the release
+        run: |
+          notes='All the songs in one folder. Unzip it and put the `StepStream Song Pack` folder in the `Songs` folder of StepMania 5, ITGmania or OutFox. StepStream comes with these songs already.
+
+          You can share, edit and sell the songs. Give credit: "PactoTech. Made with Suno." Don'\''t use the music to train AI.
+
+          This download always has the newest songs and steps.'
+          if gh release view song-pack > /dev/null 2>&1; then
+            gh api -X PATCH "repos/$GH_REPO/git/refs/tags/song-pack" -f sha="$GITHUB_SHA" -F force=true > /dev/null
+            gh release upload song-pack "$ZIP" --clobber
+          else
+            gh release create song-pack "$ZIP" --target "$GITHUB_SHA" --title "StepStream Song Pack" --notes "$notes"
+          fi
