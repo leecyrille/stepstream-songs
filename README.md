@@ -1,6 +1,6 @@
 # StepStream songs
 
-Fourteen original songs with steps, by PactoTech. They come with
+Fifteen original songs with steps, by PactoTech. They come with
 [StepStream](https://github.com/leecyrille/StepStream), a free dance game, and also work in
 StepMania 5, ITGmania and OutFox.
 
@@ -29,13 +29,14 @@ game's own estimate:
 | Beowulf's Last Fight | Drum and bass rock, with vocals | 4:31 |
 | Boots of the Damned | Hard techno | 2:11 |
 | Fast Dark Socks | Dark synth | 2:32 |
+| Nothing Happened | Techno, with vocals | 4:25 |
 | Objects Underfoot Are Closer | Electronic rock | 2:30 |
 | Sinister Steps | Dark synth | 1:45 |
 | Sir, Are You OK? | Electronic rock opera, with vocals | 2:57 |
 | Soft Shoes, Hard Feelings | Stutter house | 2:10 |
 | The Last Watch of the Emma | Dark electro, with vocals | 4:30 |
-| The Man Who Didn't Press It | Techno, with vocals | 4:25 |
 | The Music of Erich Zann | Dark electro, with vocals | 2:59 |
+| The Water's Fine | Slow drum and bass, with vocals | 4:44 |
 | Trial by Arrow | Drum and bass | 2:05 |
 | Useful Engine | Electronic rock, with vocals | 3:46 |
 
@@ -65,7 +66,7 @@ what, and keeps the game's repository small.
 
 StepStream's release build takes the `StepStream Song Pack` and `StepStream Workout` folders from the main
 branch, so what is here goes into the next release. Keep the folder names: players' scores are stored by
-them. Every song needs a .ssc and a .ogg; a workout version has only a .ssc and a banner, and its `#MUSIC`
+them. That is why the folder of Nothing Happened still has the song's first name, The Man Who Didn't Press It. Every song needs a .ssc and a .ogg; a workout version has only a .ssc and a banner, and its `#MUSIC`
 leads to the .ogg of the normal version. When a song's offset or tempo changes, change both versions.
 
 Each push to main that changes the songs also makes the song pack download again (`.github/workflows/song-pack.yml`).
