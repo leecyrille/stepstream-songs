@@ -1,6 +1,6 @@
 # StepStream songs
 
-Eleven original songs with steps, by PactoTech. They come with
+Twelve original songs with steps, by PactoTech. They come with
 [StepStream](https://github.com/leecyrille/StepStream), a free dance game, and also work in
 StepMania, ITGmania and OutFox: put the `StepStream Song Pack` folder in your `Songs` folder.
 
@@ -16,6 +16,7 @@ StepMania, ITGmania and OutFox: put the `StepStream Song Pack` folder in your `S
 | Sinister Steps | Dark synth | 1:45 |
 | Sir, Are You OK? | Electronic rock opera, with vocals | 2:57 |
 | Soft Shoes, Hard Feelings | Stutter house | 2:10 |
+| The Last Watch of the Emma | Dark electro, with vocals | 4:30 |
 | The Music of Erich Zann | Dark electro, with vocals | 2:59 |
 | Trial by Arrow | Drum and bass | 2:05 |
 | Useful Engine | Electronic rock, with vocals | 3:46 |
