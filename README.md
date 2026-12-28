@@ -1,6 +1,6 @@
 # StepStream songs
 
-Eight original songs with steps, by PactoTech. They come with
+Ten original songs with steps, by PactoTech. They come with
 [StepStream](https://github.com/leecyrille/StepStream), a free dance game, and also work in
 StepMania, ITGmania and OutFox: put the `StepStream Song Pack` folder in your `Songs` folder.
 
@@ -9,10 +9,12 @@ StepMania, ITGmania and OutFox: put the `StepStream Song Pack` folder in your `S
 | Song | Style | Length |
 |---|---|---|
 | A Slow Descent Into Footwork | Cinematic breakbeat | 2:31 |
+| Backyard Zoomies | Electronic rock, with vocals | 3:18 |
 | Boots of the Damned | Hard techno | 2:11 |
 | Fast Dark Socks | Dark synth | 2:32 |
 | Objects Underfoot Are Closer | Electronic rock | 2:30 |
 | Sinister Steps | Dark synth | 1:45 |
+| Sir, Are You OK? | Electronic rock opera, with vocals | 2:57 |
 | Soft Shoes, Hard Feelings | Stutter house | 2:10 |
 | Trial by Arrow | Drum and bass | 2:05 |
 | Useful Engine | Electronic rock, with vocals | 3:46 |
