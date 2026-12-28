@@ -1,0 +1,13 @@
+StepStream Workout
+==================
+
+By PactoTech. Made with Suno.
+
+Workout steps for the songs of the StepStream Song Pack. The music and the
+backgrounds are in the "StepStream Song Pack" folder, so keep both folders
+next to each other.
+
+The same licence as there applies: the step files (.ssc) are MIT, the music
+and pictures have their own terms. Read it in LICENSE.txt in the
+"StepStream Song Pack" folder, or at
+https://github.com/leecyrille/stepstream-songs/blob/main/StepStream%20Song%20Pack/LICENSE.txt

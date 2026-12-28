@@ -5,7 +5,7 @@ Fourteen original songs with steps, by PactoTech. They come with
 StepMania 5, ITGmania and OutFox.
 
 **[Download the song pack](https://github.com/leecyrille/stepstream-songs/releases/download/song-pack/StepStream-Song-Pack.zip)**,
-unzip it and put the `StepStream Song Pack` folder in your `Songs` folder.
+unzip it and put both folders, `StepStream Song Pack` and `StepStream Workout`, in your `Songs` folder.
 
 **The music was made with [Suno](https://suno.com), an AI music generator.**
 
@@ -39,6 +39,16 @@ game's own estimate:
 | Trial by Arrow | Drum and bass | 2:05 |
 | Useful Engine | Electronic rock, with vocals | 3:46 |
 
+## Workout versions
+
+The `StepStream Workout` folder has a second version of every song, for exercise. The steps are simple
+streams: one foot after the other from start to end, with almost no jumps, no holds and no crossovers, so
+the work is in your legs and not in reading the arrows. Each song has four levels, from Medium (6) to Expert+
+(9 or 10). They were made in December 2026 and nobody has played them yet, so the numbers are the game's own
+estimate.
+
+They use the music in the `StepStream Song Pack` folder, so keep the two folders next to each other.
+
 ## You're welcome to use them
 
 Play them, share them, edit them, use them in your videos and your own games, and sell them. You don't
@@ -53,9 +63,10 @@ what, and keeps the game's repository small.
 
 ## Changing the songs
 
-StepStream's release build takes the `StepStream Song Pack` folder from the main branch, so what is here
-goes into the next release. Keep the folder names: players' scores are stored by them. Every song needs
-a .ssc and a .ogg.
+StepStream's release build takes the `StepStream Song Pack` and `StepStream Workout` folders from the main
+branch, so what is here goes into the next release. Keep the folder names: players' scores are stored by
+them. Every song needs a .ssc and a .ogg; a workout version has only a .ssc and a banner, and its `#MUSIC`
+leads to the .ogg of the normal version. When a song's offset or tempo changes, change both versions.
 
 Each push to main that changes the songs also makes the song pack download again (`.github/workflows/song-pack.yml`).
 The website links to it, so keep the `song-pack` release.

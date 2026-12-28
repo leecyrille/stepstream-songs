@@ -6,7 +6,7 @@ name: Song pack
 on:
   push:
     branches: [main]
-    paths: ["StepStream Song Pack/**", ".github/workflows/song-pack.yml"]
+    paths: ["StepStream Song Pack/**", "StepStream Workout/**", ".github/workflows/song-pack.yml"]
   workflow_dispatch:
 
 permissions:
@@ -24,6 +24,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
       PACK: StepStream Song Pack
+      WORKOUT: StepStream Workout
       ZIP: StepStream-Song-Pack.zip
     steps:
       - uses: actions/checkout@v4
@@ -36,15 +37,21 @@ jobs:
               compgen -G "$song*.$kind" > /dev/null || { echo "no .$kind file in $song" >&2; exit 1; }
             done
           done
+          # The workout versions play the audio in the song pack's folder.
+          test -f "$WORKOUT/LICENSE.txt"
+          for song in "$WORKOUT"/*/; do
+            music=$(cat "$song"*.ssc | sed -n 's/^#MUSIC:\(.*\);.*$/\1/p' | head -n 1)
+            test -n "$music" && test -f "$song$music" || { echo "no audio for $song: $music" >&2; exit 1; }
+          done
 
-      - name: Zip the pack
+      - name: Zip the packs
         run: |
-          zip -r -X -q "$ZIP" "$PACK"
+          zip -r -X -q "$ZIP" "$PACK" "$WORKOUT"
           unzip -t -q "$ZIP"
 
       - name: Put it on the release
         run: |
-          notes='All the songs in one folder. Unzip it and put the `StepStream Song Pack` folder in the `Songs` folder of StepMania 5, ITGmania or OutFox. StepStream comes with these songs already.
+          notes='All the songs, and workout versions of them. Unzip it and put both folders, `StepStream Song Pack` and `StepStream Workout`, in the `Songs` folder of StepMania 5, ITGmania or OutFox. The workout versions use the music in the first folder, so they need it. StepStream comes with these songs already.
 
           You can share, edit and sell the songs. Give credit: "PactoTech. Made with Suno." Don'\''t use the music to train AI.
 
@@ -52,6 +59,7 @@ jobs:
           if gh release view song-pack > /dev/null 2>&1; then
             gh api -X PATCH "repos/$GH_REPO/git/refs/tags/song-pack" -f sha="$GITHUB_SHA" -F force=true > /dev/null
             gh release upload song-pack "$ZIP" --clobber
+            gh release edit song-pack --notes "$notes"
           else
             gh release create song-pack "$ZIP" --target "$GITHUB_SHA" --title "StepStream Song Pack" --notes "$notes"
           fi
