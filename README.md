@@ -2,7 +2,10 @@
 
 Fourteen original songs with steps, by PactoTech. They come with
 [StepStream](https://github.com/leecyrille/StepStream), a free dance game, and also work in
-StepMania, ITGmania and OutFox: put the `StepStream Song Pack` folder in your `Songs` folder.
+StepMania 5, ITGmania and OutFox.
+
+**[Download the song pack](https://github.com/leecyrille/stepstream-songs/releases/download/song-pack/StepStream-Song-Pack.zip)**,
+unzip it and put the `StepStream Song Pack` folder in your `Songs` folder.
 
 **The music was made with [Suno](https://suno.com), an AI music generator.**
 
@@ -40,6 +43,9 @@ what, and keeps the game's repository small.
 StepStream's release build takes the `StepStream Song Pack` folder from the main branch, so what is here
 goes into the next release. Keep the folder names: players' scores are stored by them. Every song needs
 a .ssc and a .ogg.
+
+Each push to main that changes the songs also makes the song pack download again (`.github/workflows/song-pack.yml`).
+The website links to it, so keep the `song-pack` release.
 
 The `#STEPSTREAMLYRICS` tag near the top of a .ssc says whether the song has words (`YES` or `NO`).
 StepStream keeps songs with words out of its menu music. Other games skip the tag.
