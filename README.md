@@ -9,6 +9,19 @@ unzip it and put the `StepStream Song Pack` folder in your `Songs` folder.
 
 **The music was made with [Suno](https://suno.com), an AI music generator.**
 
+Every song has five levels from Beginner to Expert, and at least one harder one called Expert+,
+rated 9 or 10. In StepMania and ITGmania, Expert is Challenge and Expert+ is Edit. Five songs have a
+second Expert+ for very strong players. Nobody has played those five yet, so their numbers are the
+game's own estimate:
+
+| Song | Second Expert+ |
+|---|---|
+| Boots of the Damned | 11 |
+| Fast Dark Socks | 11 |
+| Useful Engine | 11 |
+| Beowulf's Last Fight | 12 |
+| Trial by Arrow | 13 |
+
 | Song | Style | Length |
 |---|---|---|
 | A Slow Descent Into Footwork | Cinematic breakbeat | 2:31 |
