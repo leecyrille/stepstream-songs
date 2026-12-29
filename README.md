@@ -72,5 +72,9 @@ leads to the .ogg of the normal version. When a song's offset or tempo changes, 
 Each push to main that changes the songs also makes the song pack download again (`.github/workflows/song-pack.yml`).
 The website links to it, so keep the `song-pack` release.
 
+Beowulf's Last Fight brings its own dragon for StepStream's visualizer: three `.milk` files and a `textures` folder, the
+same in the normal and the workout version, so change both. The pictures were made with Suno, like the song's.
+`#STEPSTREAMPRESETS` says at which beat each one shows. It needs StepStream 20261228.1826 or newer. Other games skip the tag.
+
 The `#STEPSTREAMLYRICS` tag near the top of a .ssc says whether the song has words (`YES` or `NO`).
 StepStream keeps songs with words out of its menu music. Other games skip the tag.
