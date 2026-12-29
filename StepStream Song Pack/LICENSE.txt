@@ -5,7 +5,8 @@ By PactoTech. Made with Suno.
 
 The steps
 ---------
-The step files (.ssc) are under the MIT licence, like the game:
+The step files (.ssc) and the visualizer files (.milk) are under the MIT
+licence, like the game:
 
 Copyright (c) 2026 PactoTech
 
