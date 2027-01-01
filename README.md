@@ -11,8 +11,8 @@ unzip it and put both folders, `StepStream Song Pack` and `StepStream Workout`, 
 
 Every song has five levels from Beginner to Expert, and at least one harder one called Expert+,
 rated 9 or 10. In StepMania and ITGmania, Expert is Challenge and Expert+ is Edit. Five songs have a
-second Expert+ for very strong players. Nobody has played those five yet, so their numbers are the
-game's own estimate:
+second Expert+ for very strong players. Their numbers are the game's own estimate, and we're looking for
+feedback on steps rated above 10:
 
 | Song | Second Expert+ |
 |---|---|
@@ -45,8 +45,7 @@ game's own estimate:
 The `StepStream Workout` folder has a second version of every song, for exercise. The steps are simple
 streams: one foot after the other from start to end, with almost no jumps, no holds and no crossovers, so
 the work is in your legs and not in reading the arrows. Each song has four levels, from Medium (6) to Expert+
-(9 or 10). They were made in December 2026 and nobody has played them yet, so the numbers are the game's own
-estimate.
+(9 or 10). The numbers are the game's own estimate.
 
 They use the music in the `StepStream Song Pack` folder, so keep the two folders next to each other.
 
