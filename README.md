@@ -1,6 +1,6 @@
 # StepStream songs
 
-Seventeen original songs with steps, by PactoTech. They come with
+Eighteen original songs with steps, by PactoTech. They come with
 [StepStream](https://github.com/leecyrille/StepStream), a free dance game, and also work in
 StepMania 5, ITGmania and OutFox.
 
@@ -29,6 +29,7 @@ feedback on steps rated above 10:
 | Beowulf's Last Fight | Drum and bass rock, with vocals | 4:31 |
 | Boots of the Damned | Hard techno | 2:11 |
 | Fast Dark Socks | Dark synth | 2:32 |
+| Just Behind You | Dark trance, with vocals | 2:43 |
 | Nothing Happened | Techno, with vocals | 4:25 |
 | Objects Underfoot Are Closer | Electronic rock | 2:30 |
 | Sinister Steps | Dark synth | 1:45 |
