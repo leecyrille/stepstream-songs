@@ -74,6 +74,8 @@ The website links to it, so keep the `song-pack` release.
 
 Beowulf's Last Fight brings its own dragon for StepStream's visualizer: three `.milk` files and a `textures` folder, the
 same in the normal and the workout version, so change both. The pictures were made with Suno, like the song's.
+The Last Watch of the Emma does the same with one file, in which Cthulhu comes up and fights the ship. Its pictures were
+painted with FLUX.2 [klein] 4B (Apache 2.0). From the first release after 20261228.2314 the stats make way for it in one player.
 `#STEPSTREAMPRESETS` says at which beat each one shows. It needs StepStream 20261228.1826 or newer. Other games skip the tag.
 
 The `#STEPSTREAMLYRICS` tag near the top of a .ssc says whether the song has words (`YES` or `NO`).
