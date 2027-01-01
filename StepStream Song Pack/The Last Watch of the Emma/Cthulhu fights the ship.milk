@@ -310,418 +310,546 @@ per_frame_278=v = if(above(life, 14.41), 0.68, v);
 per_frame_279=v = if(above(life, 16.72), 0.46, v);
 per_frame_280=v = if(above(life, 21.8), 0.74, v);
 per_frame_281=q14 = q14 + v;
-per_frame_282=v = -0.02;
-per_frame_283=u = min(max((life - 0.28) / 3.93, 0), 1); v = v + 0.04 * u * u * (3 - 2 * u);
-per_frame_284=v = v + -0.12 * above(life, 4.21);
-per_frame_285=u = min(max((life - 4.21) / 2.37, 0), 1); v = v + -0.4 * u * u * (3 - 2 * u);
-per_frame_286=u = min(max((life - 6.58) / 2.26, 0), 1); v = v + -0.12 * u * u * (3 - 2 * u);
-per_frame_287=v = v + -0.06 * above(life, 8.84);
-per_frame_288=v = v + 0.16 * above(life, 11.62);
-per_frame_289=u = min(max((life - 11.62) / 2.79, 0), 1); v = v + -0.04 * u * u * (3 - 2 * u);
-per_frame_290=v = v + -0.14 * above(life, 14.41);
-per_frame_291=v = v + -0.45 * above(life, 16.72);
-per_frame_292=v = v + 0.53 * above(life, 21.8);
-per_frame_293=u = min(max((life - 21.8) / 2.78, 0), 1); v = v + 0.04 * u * u * (3 - 2 * u);
-per_frame_294=u = min(max((life - 24.58) / 1.4, 0), 1); v = v + 1.13 * u * u * (3 - 2 * u);
-per_frame_295=u = min(max((life - 25.98) / 0.48, 0), 1); v = v + 0.95 * u * u * (3 - 2 * u);
-per_frame_296=q26 = v;
-per_frame_297=v = 0;
-per_frame_298=u = min(max((life - 1.68) / 1.6, 0), 1); v = v + 0.16 * u * u * (3 - 2 * u);
-per_frame_299=u = min(max((life - 3.28) / 0.93, 0), 1); v = v + 0.46 * u * u * (3 - 2 * u);
-per_frame_300=u = min(max((life - 4.21) / 1.27, 0), 1); v = v + -0.62 * u * u * (3 - 2 * u);
-per_frame_301=q25 = v;
-per_frame_302=q18 = 0;
-per_frame_303=w = 1.25 * above(life, 4.21) * exp(-max(life - 4.21, 0) * 0.75);
-per_frame_304=q18 = w * below(life, 8.84);
-per_frame_305=w = 0.85 * above(life, 10.25) * exp(-max(life - 10.25, 0) * 1.7) + 0.8 * above(life, 15.34) * exp(-max(life - 15.34, 0) * 1.7) + 0.9 * above(life, 16.27) * exp(-max(life - 16.27, 0) * 1.7) + 1.2 * above(life, 24.6) * exp(-max(life - 24.6, 0) * 1.7);
-per_frame_306=q18 = q18 + w * (1 - equal(q21, 3));
-per_frame_307=q18 = q18 + 0.16 * above(q21, 0.5) * below(q21, 2.5);
-per_frame_308=v = -0.6;
-per_frame_309=u = min(max((life - 0.28) / 3.93, 0), 1); v = v + 1 * u * u * (3 - 2 * u);
-per_frame_310=v = v + -1.4 * above(life, 4.21);
-per_frame_311=u = min(max((life - 4.21) / 4.63, 0), 1); v = v + 1.9 * u * u * (3 - 2 * u);
-per_frame_312=v = v + 0.1 * above(life, 8.84);
-per_frame_313=u = min(max((life - 8.84) / 2.78, 0), 1); v = v + -1.6 * u * u * (3 - 2 * u);
-per_frame_314=v = v + -0.3 * above(life, 11.62);
-per_frame_315=u = min(max((life - 11.62) / 2.79, 0), 1); v = v + 1.7 * u * u * (3 - 2 * u);
-per_frame_316=v = v + 0.1 * above(life, 14.41);
-per_frame_317=u = min(max((life - 14.41) / 2.31, 0), 1); v = v + -1.7 * u * u * (3 - 2 * u);
-per_frame_318=v = v + -0.1 * above(life, 16.72);
-per_frame_319=u = min(max((life - 16.72) / 5.08, 0), 1); v = v + 1.9 * u * u * (3 - 2 * u);
-per_frame_320=v = v + -1.9 * above(life, 21.8);
-per_frame_321=u = min(max((life - 21.8) / 4.66, 0), 1); v = v + 1.7 * u * u * (3 - 2 * u);
-per_frame_322=q19 = v;
-per_frame_323=v = 0;
-per_frame_324=v = v + -1 * above(life, 4.21);
-per_frame_325=u = min(max((life - 4.21) / 4.63, 0), 1); v = v + 1.3 * u * u * (3 - 2 * u);
-per_frame_326=v = v + -0.9 * above(life, 8.84);
-per_frame_327=u = min(max((life - 8.84) / 2.78, 0), 1); v = v + 1 * u * u * (3 - 2 * u);
-per_frame_328=v = v + -0.9 * above(life, 11.62);
-per_frame_329=u = min(max((life - 11.62) / 2.79, 0), 1); v = v + 0.7 * u * u * (3 - 2 * u);
-per_frame_330=v = v + 0.2 * above(life, 14.41);
-per_frame_331=u = min(max((life - 14.41) / 2.31, 0), 1); v = v + -0.9 * u * u * (3 - 2 * u);
-per_frame_332=v = v + 1 * above(life, 16.72);
-per_frame_333=u = min(max((life - 16.72) / 5.08, 0), 1); v = v + -1 * u * u * (3 - 2 * u);
-per_frame_334=v = v + 0.1 * above(life, 21.8);
-per_frame_335=u = min(max((life - 21.8) / 4.66, 0), 1); v = v + -0.6 * u * u * (3 - 2 * u);
-per_frame_336=q8 = v;
-per_frame_337=q27 = 0;
-per_frame_338=q27 = 1 * above(life, 10.25) * exp(-max(life - 10.25, 0) * 1.5) + 0.7 * above(life, 11.2) * exp(-max(life - 11.2, 0) * 1.5) + 1 * above(life, 15.34) * exp(-max(life - 15.34, 0) * 1.5) + 1.1 * above(life, 16.27) * exp(-max(life - 16.27, 0) * 1.5) + 0.9 * above(life, 24.64) * exp(-max(life - 24.64, 0) * 1.5);
-per_frame_339=q27 = q27 * (equal(q21, 2) + equal(q21, 1) * above(life, 24.28));
-per_frame_340=q32 = q14 + 0.10 + 0.22 * above(life, 11.18) - 0.30 * above(life, 14.28) + 0.35 * above(life, 16.23);
-per_frame_341=q4 = q15 - 0.12;
-per_frame_342=jolt = 1.2 * above(life, 4.21) * exp(-max(life - 4.21, 0) * 3.2) + 1 * above(life, 10.25) * exp(-max(life - 10.25, 0) * 3.2) + 0.5 * above(life, 11.2) * exp(-max(life - 11.2, 0) * 3.2) + 0.5 * above(life, 11.62) * exp(-max(life - 11.62, 0) * 3.2) + 1 * above(life, 15.34) * exp(-max(life - 15.34, 0) * 3.2) + 1.1 * above(life, 16.27) * exp(-max(life - 16.27, 0) * 3.2) + 1.2 * above(life, 19) * exp(-max(life - 19, 0) * 3.2) + 1 * above(life, 24.6) * exp(-max(life - 24.6, 0) * 3.2);
-per_frame_343=v = 0;
-per_frame_344=u = min(max((life - 1.28) / 2.93, 0), 1); v = v + 0.7 * u * u * (3 - 2 * u);
-per_frame_345=u = min(max((life - 4.21) / 1.27, 0), 1); v = v + -0.35 * u * u * (3 - 2 * u);
-per_frame_346=u = min(max((life - 5.48) / 1.8, 0), 1); v = v + -0.35 * u * u * (3 - 2 * u);
-per_frame_347=rumble = v;
-per_frame_348=bolt = 0.8 * above(life, 1.83) * exp(-max(life - 1.83, 0) * 6) + 1.2 * above(life, 4.21) * exp(-max(life - 4.21, 0) * 6) + 0.9 * above(life, 6.98) * exp(-max(life - 6.98, 0) * 6) + 0.7 * above(life, 7.91) * exp(-max(life - 7.91, 0) * 6) + 1.1 * above(life, 11.62) * exp(-max(life - 11.62, 0) * 6) + 0.8 * above(life, 13.48) * exp(-max(life - 13.48, 0) * 6) + 1 * above(life, 19) * exp(-max(life - 19, 0) * 6) + 0.7 * above(life, 21.8) * exp(-max(life - 21.8, 0) * 6) + 0.8 * above(life, 23.68) * exp(-max(life - 23.68, 0) * 6) + 1.1 * above(life, 24.6) * exp(-max(life - 24.6, 0) * 6);
-per_frame_349=flash = max(flash * exp(-dt * 7), beat * above(rand(100), 74) * 0.75);
-per_frame_350=v = 0.35;
-per_frame_351=u = min(max((life - 4.11) / 1.77, 0), 1); v = v + 0.45 * u * u * (3 - 2 * u);
-per_frame_352=u = min(max((life - 5.88) / 1.2, 0), 1); v = v + 0.2 * u * u * (3 - 2 * u);
-per_frame_353=q30 = v;
-per_frame_354=v = 0;
-per_frame_355=u = min(max((life - 0) / 0.88, 0), 1); v = v + 1 * u * u * (3 - 2 * u);
-per_frame_356=u = min(max((life - 25.88) / 0.9, 0), 1); v = v + -1 * u * u * (3 - 2 * u);
-per_frame_357=q31 = v;
-per_frame_358=v = 0;
-per_frame_359=u = min(max((life - 0.58) / 2.3, 0), 1); v = v + 0.75 * u * u * (3 - 2 * u);
-per_frame_360=u = min(max((life - 2.88) / 1.33, 0), 1); v = v + 0.45 * u * u * (3 - 2 * u);
-per_frame_361=u = min(max((life - 4.21) / 21.27, 0), 1); v = v + -0.1 * u * u * (3 - 2 * u);
-per_frame_362=u = min(max((life - 25.48) / 1.2, 0), 1); v = v + -0.6 * u * u * (3 - 2 * u);
-per_frame_363=q5 = v;
-per_frame_364=q20 = max(flash, bolt);
-per_frame_365=shake = jolt + rumble * (0.35 + kick);
-per_frame_366=q2 = q2was + dt * (0.9 + 0.5 * voice + 1.4 * kick + 1.5 * jolt);
-per_frame_367=q2was = q2;
-per_frame_368=q10 = q10 + shake * 0.016 * sin(life * 47) + 0.012 * sin(life * 0.7);
-per_frame_369=q11 = q11 + shake * 0.020 * sin(life * 39) + 0.010 * sin(life * 0.9);
-per_frame_370=q12 = q12 * (1 + 0.010 * kick + 0.008 * sin(life * 1.1));
-per_frame_371=q13 = q13 + 0.015 * sin(life * 0.8);
-per_frame_372=q14 = q14 + shake * 0.012 * sin(life * 43);
-per_frame_373=q15 = q15 + 0.020 * sin(life * 1.7) + shake * 0.014 * sin(life * 51);
-per_frame_374=q17 = q17 + 0.045 * sin(life * 1.3 + 0.5);
-per_frame_375=q26 = q26 + shake * 0.010 * sin(life * 45);
-per_frame_376=q23 = q23 + 0.07 * sin(life * 1.25);
-per_frame_377=q22 = q22 + 0.05 * sin(life * 0.95 + 1);
-per_frame_378=q24 = q24 + 0.03 * sin(life * 1.05);
-per_frame_379=q29 = q29 + 0.04 * sin(life * 1.6) + 0.04 * voice * equal(q21, 3) * sin(life * 23);
-per_frame_380=q5 = q5 * (0.85 + 0.25 * voice + 0.35 * kick);
+per_frame_282=q32 = q32 + q14 * (1 - equal(q21, 1));
+per_frame_283=v = -0.02;
+per_frame_284=u = min(max((life - 0.28) / 3.93, 0), 1); v = v + 0.04 * u * u * (3 - 2 * u);
+per_frame_285=v = v + -0.12 * above(life, 4.21);
+per_frame_286=u = min(max((life - 4.21) / 2.37, 0), 1); v = v + -0.4 * u * u * (3 - 2 * u);
+per_frame_287=u = min(max((life - 6.58) / 2.26, 0), 1); v = v + -0.12 * u * u * (3 - 2 * u);
+per_frame_288=v = v + -0.06 * above(life, 8.84);
+per_frame_289=v = v + 0.16 * above(life, 11.62);
+per_frame_290=u = min(max((life - 11.62) / 2.79, 0), 1); v = v + -0.04 * u * u * (3 - 2 * u);
+per_frame_291=v = v + -0.14 * above(life, 14.41);
+per_frame_292=v = v + -0.45 * above(life, 16.72);
+per_frame_293=v = v + 0.53 * above(life, 21.8);
+per_frame_294=u = min(max((life - 21.8) / 2.78, 0), 1); v = v + 0.04 * u * u * (3 - 2 * u);
+per_frame_295=u = min(max((life - 24.58) / 1.4, 0), 1); v = v + 1.13 * u * u * (3 - 2 * u);
+per_frame_296=u = min(max((life - 25.98) / 0.48, 0), 1); v = v + 0.95 * u * u * (3 - 2 * u);
+per_frame_297=q26 = v;
+per_frame_298=v = 0;
+per_frame_299=u = min(max((life - 1.68) / 1.6, 0), 1); v = v + 0.16 * u * u * (3 - 2 * u);
+per_frame_300=u = min(max((life - 3.28) / 0.93, 0), 1); v = v + 0.46 * u * u * (3 - 2 * u);
+per_frame_301=u = min(max((life - 4.21) / 1.27, 0), 1); v = v + -0.62 * u * u * (3 - 2 * u);
+per_frame_302=q25 = v;
+per_frame_303=q18 = 0;
+per_frame_304=w = 1.25 * above(life, 4.21) * exp(-max(life - 4.21, 0) * 0.75);
+per_frame_305=q18 = w * below(life, 8.84);
+per_frame_306=w = 0.85 * above(life, 10.25) * exp(-max(life - 10.25, 0) * 1.7) + 0.8 * above(life, 15.34) * exp(-max(life - 15.34, 0) * 1.7) + 0.9 * above(life, 16.27) * exp(-max(life - 16.27, 0) * 1.7) + 1.2 * above(life, 24.6) * exp(-max(life - 24.6, 0) * 1.7);
+per_frame_307=q18 = q18 + w * (1 - equal(q21, 3));
+per_frame_308=q18 = q18 + 0.16 * above(q21, 0.5) * below(q21, 2.5);
+per_frame_309=v = -0.6;
+per_frame_310=u = min(max((life - 0.28) / 3.93, 0), 1); v = v + 1 * u * u * (3 - 2 * u);
+per_frame_311=v = v + -1.4 * above(life, 4.21);
+per_frame_312=u = min(max((life - 4.21) / 4.63, 0), 1); v = v + 1.9 * u * u * (3 - 2 * u);
+per_frame_313=v = v + 0.1 * above(life, 8.84);
+per_frame_314=u = min(max((life - 8.84) / 2.78, 0), 1); v = v + -1.6 * u * u * (3 - 2 * u);
+per_frame_315=v = v + -0.3 * above(life, 11.62);
+per_frame_316=u = min(max((life - 11.62) / 2.79, 0), 1); v = v + 1.7 * u * u * (3 - 2 * u);
+per_frame_317=v = v + 0.1 * above(life, 14.41);
+per_frame_318=u = min(max((life - 14.41) / 2.31, 0), 1); v = v + -1.7 * u * u * (3 - 2 * u);
+per_frame_319=v = v + -0.1 * above(life, 16.72);
+per_frame_320=u = min(max((life - 16.72) / 5.08, 0), 1); v = v + 1.9 * u * u * (3 - 2 * u);
+per_frame_321=v = v + -1.9 * above(life, 21.8);
+per_frame_322=u = min(max((life - 21.8) / 4.66, 0), 1); v = v + 1.7 * u * u * (3 - 2 * u);
+per_frame_323=q19 = v;
+per_frame_324=v = 0;
+per_frame_325=v = v + -1 * above(life, 4.21);
+per_frame_326=u = min(max((life - 4.21) / 4.63, 0), 1); v = v + 1.3 * u * u * (3 - 2 * u);
+per_frame_327=v = v + -0.9 * above(life, 8.84);
+per_frame_328=u = min(max((life - 8.84) / 2.78, 0), 1); v = v + 1 * u * u * (3 - 2 * u);
+per_frame_329=v = v + -0.9 * above(life, 11.62);
+per_frame_330=u = min(max((life - 11.62) / 2.79, 0), 1); v = v + 0.7 * u * u * (3 - 2 * u);
+per_frame_331=v = v + 0.2 * above(life, 14.41);
+per_frame_332=u = min(max((life - 14.41) / 2.31, 0), 1); v = v + -0.9 * u * u * (3 - 2 * u);
+per_frame_333=v = v + 1 * above(life, 16.72);
+per_frame_334=u = min(max((life - 16.72) / 5.08, 0), 1); v = v + -1 * u * u * (3 - 2 * u);
+per_frame_335=v = v + 0.1 * above(life, 21.8);
+per_frame_336=u = min(max((life - 21.8) / 4.66, 0), 1); v = v + -0.6 * u * u * (3 - 2 * u);
+per_frame_337=q8 = v;
+per_frame_338=hitat = -9;
+per_frame_339=hitat = if(above(life, 4.21), 4.21, hitat);
+per_frame_340=hitat = if(above(life, 6.06), 6.06, hitat);
+per_frame_341=hitat = if(above(life, 6.99), 6.99, hitat);
+per_frame_342=hitat = if(above(life, 7.91), 7.91, hitat);
+per_frame_343=hitat = if(above(life, 10.25), 10.25, hitat);
+per_frame_344=hitat = if(above(life, 11.2), 11.2, hitat);
+per_frame_345=hitat = if(above(life, 12.55), 12.55, hitat);
+per_frame_346=hitat = if(above(life, 13.48), 13.48, hitat);
+per_frame_347=hitat = if(above(life, 15.34), 15.34, hitat);
+per_frame_348=hitat = if(above(life, 16.27), 16.27, hitat);
+per_frame_349=hitat = if(above(life, 17.66), 17.66, hitat);
+per_frame_350=hitat = if(above(life, 19), 19, hitat);
+per_frame_351=hitat = if(above(life, 22.28), 22.28, hitat);
+per_frame_352=hitat = if(above(life, 23.21), 23.21, hitat);
+per_frame_353=hitat = if(above(life, 24.6), 24.6, hitat);
+per_frame_354=q4 = life - hitat;
+per_frame_355=v = 0;
+per_frame_356=v = if(above(life, 4.21), 1.3, v);
+per_frame_357=v = if(above(life, 6.06), 0.8, v);
+per_frame_358=v = if(above(life, 6.99), 0.8, v);
+per_frame_359=v = if(above(life, 7.91), 0.75, v);
+per_frame_360=v = if(above(life, 10.25), 1.1, v);
+per_frame_361=v = if(above(life, 11.2), 0.8, v);
+per_frame_362=v = if(above(life, 12.55), 0.8, v);
+per_frame_363=v = if(above(life, 13.48), 0.9, v);
+per_frame_364=v = if(above(life, 15.34), 1.1, v);
+per_frame_365=v = if(above(life, 16.27), 1.25, v);
+per_frame_366=v = if(above(life, 17.66), 0.8, v);
+per_frame_367=v = if(above(life, 19), 1.2, v);
+per_frame_368=v = if(above(life, 22.28), 0.7, v);
+per_frame_369=v = if(above(life, 23.21), 0.85, v);
+per_frame_370=v = if(above(life, 24.6), 1.3, v);
+per_frame_371=q27 = v * exp(-q4 * 0.55);
+per_frame_372=q32 = 0;
+per_frame_373=q32 = if(above(life, 4.21), 0.3, q32);
+per_frame_374=q32 = if(above(life, 6.06), 1.05, q32);
+per_frame_375=q32 = if(above(life, 6.99), 0.95, q32);
+per_frame_376=q32 = if(above(life, 7.91), 1.1, q32);
+per_frame_377=q32 = if(above(life, 10.25), 0.1, q32);
+per_frame_378=q32 = if(above(life, 11.2), -0.22, q32);
+per_frame_379=q32 = if(above(life, 12.55), 0.95, q32);
+per_frame_380=q32 = if(above(life, 13.48), 1, q32);
+per_frame_381=q32 = if(above(life, 15.34), 0.06, q32);
+per_frame_382=q32 = if(above(life, 16.27), -0.16, q32);
+per_frame_383=q32 = if(above(life, 17.66), 0.25, q32);
+per_frame_384=q32 = if(above(life, 19), 0.45, q32);
+per_frame_385=q32 = if(above(life, 22.28), 1, q32);
+per_frame_386=q32 = if(above(life, 23.21), 0.9, q32);
+per_frame_387=q32 = if(above(life, 24.6), 0.2, q32);
+per_frame_388=jolt = 1.2 * above(life, 4.21) * exp(-max(life - 4.21, 0) * 3.2) + 1 * above(life, 10.25) * exp(-max(life - 10.25, 0) * 3.2) + 0.5 * above(life, 11.2) * exp(-max(life - 11.2, 0) * 3.2) + 0.5 * above(life, 11.62) * exp(-max(life - 11.62, 0) * 3.2) + 1 * above(life, 15.34) * exp(-max(life - 15.34, 0) * 3.2) + 1.1 * above(life, 16.27) * exp(-max(life - 16.27, 0) * 3.2) + 1.2 * above(life, 19) * exp(-max(life - 19, 0) * 3.2) + 1 * above(life, 24.6) * exp(-max(life - 24.6, 0) * 3.2);
+per_frame_389=v = 0;
+per_frame_390=u = min(max((life - 1.28) / 2.93, 0), 1); v = v + 0.7 * u * u * (3 - 2 * u);
+per_frame_391=u = min(max((life - 4.21) / 1.27, 0), 1); v = v + -0.35 * u * u * (3 - 2 * u);
+per_frame_392=u = min(max((life - 5.48) / 1.8, 0), 1); v = v + -0.35 * u * u * (3 - 2 * u);
+per_frame_393=rumble = v;
+per_frame_394=bolt = 0.8 * above(life, 1.83) * exp(-max(life - 1.83, 0) * 6) + 1.2 * above(life, 4.21) * exp(-max(life - 4.21, 0) * 6) + 0.9 * above(life, 6.98) * exp(-max(life - 6.98, 0) * 6) + 0.7 * above(life, 7.91) * exp(-max(life - 7.91, 0) * 6) + 1.1 * above(life, 11.62) * exp(-max(life - 11.62, 0) * 6) + 0.8 * above(life, 13.48) * exp(-max(life - 13.48, 0) * 6) + 1 * above(life, 19) * exp(-max(life - 19, 0) * 6) + 0.7 * above(life, 21.8) * exp(-max(life - 21.8, 0) * 6) + 0.8 * above(life, 23.68) * exp(-max(life - 23.68, 0) * 6) + 1.1 * above(life, 24.6) * exp(-max(life - 24.6, 0) * 6);
+per_frame_395=flash = max(flash * exp(-dt * 7), beat * above(rand(100), 74) * 0.75 * below(q27, 0.55));
+per_frame_396=v = 0.35;
+per_frame_397=u = min(max((life - 4.11) / 1.77, 0), 1); v = v + 0.45 * u * u * (3 - 2 * u);
+per_frame_398=u = min(max((life - 5.88) / 1.2, 0), 1); v = v + 0.2 * u * u * (3 - 2 * u);
+per_frame_399=q30 = v;
+per_frame_400=v = 0;
+per_frame_401=u = min(max((life - 0) / 0.88, 0), 1); v = v + 1 * u * u * (3 - 2 * u);
+per_frame_402=u = min(max((life - 25.88) / 0.9, 0), 1); v = v + -1 * u * u * (3 - 2 * u);
+per_frame_403=q31 = v;
+per_frame_404=v = 0;
+per_frame_405=u = min(max((life - 0.58) / 2.3, 0), 1); v = v + 0.75 * u * u * (3 - 2 * u);
+per_frame_406=u = min(max((life - 2.88) / 1.33, 0), 1); v = v + 0.45 * u * u * (3 - 2 * u);
+per_frame_407=u = min(max((life - 4.21) / 21.27, 0), 1); v = v + -0.1 * u * u * (3 - 2 * u);
+per_frame_408=u = min(max((life - 25.48) / 1.2, 0), 1); v = v + -0.6 * u * u * (3 - 2 * u);
+per_frame_409=q5 = v;
+per_frame_410=q20 = max(flash, bolt);
+per_frame_411=shake = jolt + rumble * (0.35 + kick);
+per_frame_412=q2 = q2was + dt * (0.9 + 0.5 * voice + 1.4 * kick + 1.5 * jolt);
+per_frame_413=q2was = q2;
+per_frame_414=q10 = q10 + shake * 0.016 * sin(life * 47) + 0.012 * sin(life * 0.7);
+per_frame_415=q11 = q11 + shake * 0.020 * sin(life * 39) + 0.010 * sin(life * 0.9);
+per_frame_416=lift = equal(q21, 2) * q27 * exp(-sqr((q4 - 0.62) / 0.34)) + equal(q21, 1) * above(life, 2) * 0.6 * q27 * exp(-sqr((q4 - 0.95) / 0.36));
+per_frame_417=q15 = q15 + 0.26 * lift;
+per_frame_418=q17 = q17 + 0.55 * lift * (0.75 - q4);
+per_frame_419=q12 = q12 * (1 + 0.010 * kick + 0.008 * sin(life * 1.1));
+per_frame_420=q13 = q13 + 0.015 * sin(life * 0.8);
+per_frame_421=q14 = q14 + shake * 0.012 * sin(life * 43);
+per_frame_422=q15 = q15 + 0.020 * sin(life * 1.7) + shake * 0.014 * sin(life * 51);
+per_frame_423=q17 = q17 + 0.045 * sin(life * 1.3 + 0.5);
+per_frame_424=q26 = q26 + shake * 0.010 * sin(life * 45);
+per_frame_425=q23 = q23 + 0.07 * sin(life * 1.25);
+per_frame_426=q22 = q22 + 0.05 * sin(life * 0.95 + 1);
+per_frame_427=q24 = q24 + 0.03 * sin(life * 1.05);
+per_frame_428=q29 = q29 + 0.04 * sin(life * 1.6) + 0.04 * voice * equal(q21, 3) * sin(life * 23);
+per_frame_429=q5 = q5 * (0.85 + 0.25 * voice + 0.35 * kick);
 warp_1=`sampler sampler_stepstream_emma_light;
 warp_2=`sampler sampler_stepstream_emma_shape;
 warp_3=`sampler sampler_stepstream_emma_storm;
 warp_4=`float2 turned(float2 v, float a) { return float2(v.x * cos(a) + v.y * sin(a), v.y * cos(a) - v.x * sin(a)); }
 warp_5=`float near(float2 v, float2 a, float2 b) { float2 d = b - a; return length(v - a - d * saturate(dot(v - a, d) / dot(d, d))); }
-warp_6=`float3 fire(float h) { return float3(smoothstep(0.05, 0.60, h) * 1.1, 0.62 * smoothstep(0.30, 1.0, h), 0.22 * smoothstep(0.80, 1.15, h)); }
-warp_7=`// The storm picture: sky, splash and explosion share the upper half, the sea has the lower one; past an edge it mirrors.
-warp_8=`float3 storm(float2 t) { t = abs(frac(t * 0.5 + 0.5) * 2 - 1); return tex2D(sampler_stepstream_emma_storm, float2(t.x, 0.004 + t.y * 0.492)).xyz; }
-warp_9=`float waves(float2 t) { t = abs(frac(t * 0.5 + 0.5) * 2 - 1); return tex2D(sampler_stepstream_emma_storm, float2(t.x, 0.504 + t.y * 0.492)).x; }
-warp_10=`// Where in the file a place on a piece is. r: its corner and size there; look: how far the camera moved, slid by the depth.
-warp_11=`float2 place(float2 t, float4 r, float2 look) {
-warp_12=`  float2 a = r.xy + saturate(t) * r.zw;
-warp_13=`  a = r.xy + clamp(t + look * (tex2D(sampler_stepstream_emma_light, a).z - 0.55), 0.004, 0.996) * r.zw;
-warp_14=`  a = r.xy + clamp(t + look * (tex2D(sampler_stepstream_emma_light, a).z - 0.55), 0.004, 0.996) * r.zw;
-warp_15=`  return a;
-warp_16=`}
-warp_17=`// An arm or a wing on its hinge h, turned by a. w0: is this place on it now, w1: is the place it came from.
-warp_18=`shader_body
-warp_19=`{
-warp_20=`  float asp = texsize.x * texsize.w;
-warp_21=`  float2 p = (uv - 0.5) * float2(2 * asp, -2);
-warp_22=`  float2 look = float2(q19 * 0.050, -q8 * 0.040);
-warp_23=`  float4 n1 = tex2D(sampler_noise_hq, uv * float2(0.50, 0.34) + float2(q1 * 0.024 + q19 * 0.02, q1 * 0.010));
-warp_24=`  float4 n2 = tex2D(sampler_noise_hq, uv * float2(1.5, 1.1) + float2(q1 * 0.050, -q1 * 0.045) + n1.xy * 0.25);
-warp_25=`  float side = step(1.5, q21) * step(q21, 2.5);
-warp_26=`  float head = step(2.5, q21);
-warp_27=`  float open = step(q21, 0.5);
-warp_28=`
-warp_29=`  // What hangs in the air: spray and smoke drift up and outwards from the last frame.
-warp_30=`  float2 off = p - float2(q10, q11);
-warp_31=`  float2 back = float2(-0.006, 0.006) + (n1.zw - 0.5) * 0.008 + (n2.xy - 0.5) * 0.005 + off * (0.003 + 0.006 * q3 + 0.016 * q28);
-warp_32=`  float3 old = tex2D(sampler_main, uv - back * float2(0.5 / asp, -0.5) * q9).xyz;
-warp_33=`  float3 light = max(old - 0.004 * q9, 0) * pow(0.88, q9);
-warp_34=`
-warp_35=`  // The night: cloud, a sick light behind him, lightning.
-warp_36=`  float2 from = p - float2(q10 * 0.7, max(q11, -0.35) + 0.42);
-warp_37=`  float2 sky = turned(from, 0.05 * sin(q1 * 0.21)) * float2(0.25, -0.40) / (1.05 + 0.012 * q1) + look * 0.5 + (n1.xy - 0.5) * 0.05 + (n2.xy - 0.5) * 0.012;
-warp_38=`  float cloud = storm(sky + 0.5).x;
-warp_39=`  float halo = exp(-dot(from, from) * 0.55);
-warp_40=`  float3 bolt = float3(0.50, 0.95, 0.86);
-warp_41=`  float3 c = float3(0.05, 0.42, 0.36) * cloud * (0.16 + 0.80 * halo) * (0.55 + 0.35 * q3) + bolt * (0.03 + cloud) * q20 * (0.30 + 0.5 * halo);
-warp_42=`  float2 jag = tex2D(sampler_noise_hq, float2(q6 * 7.3, p.y * 0.10 + q6)).xy + 0.35 * tex2D(sampler_noise_hq, float2(q6 * 3.1, p.y * 0.55)).xy;
-warp_43=`  float at = (q6 * 2 - 1) * asp * 0.95 + (jag.x - 0.67) * 1.6;
-warp_44=`  c += bolt * q20 * q20 * 0.012 / (abs(p.x - at) + 0.006) * smoothstep(-0.4, 0.2, p.y - q26);
-warp_45=`  float solid = 0;
+warp_6=`// The storm picture, three strips: sky, splash, blast; sea, column, fan; curling wave, all of its body, spray. Past an edge it mirrors.
+warp_7=`float3 strip(float2 t, float n) { t = abs(frac(t * 0.5 + 0.5) * 2 - 1); return tex2D(sampler_stepstream_emma_storm, float2(t.x, (n + 0.006 + t.y * 0.988) / 3)).xyz; }
+warp_8=`float3 storm(float2 t) { return strip(t, 0); }
+warp_9=`float waves(float2 t) { return strip(t, 1).x; }
+warp_10=`float2 over(float2 a, float2 b) { return float2(1 - (1 - a.x) * (1 - b.x), lerp(a.y, b.y, b.x)); }
+warp_11=`// Water thrown up: b from the foot of it, size half its width and its height, age in seconds. It shoots up, hangs, tears and falls.
+warp_12=`float2 thrown(float2 b, float2 size, float age, float n, float3 pick) {
+warp_13=`  float up = 1 - exp(-age * 8);
+warp_14=`  float fall = max(age - 0.35, 0);
+warp_15=`  float2 k = float2(b.x / (size.x * (0.45 + 0.55 * up + 0.22 * age)), (b.y + 0.55 * fall * fall * size.y) / (size.y * up + 0.001));
+warp_16=`  if (age < 0 || age > 2.4 || abs(k.x) > 1 || k.y < 0 || k.y > 1) return float2(0, 0);
+warp_17=`  float a = dot(strip(float2(k.x * 0.5 + 0.5, 1 - k.y), n), pick);
+warp_18=`  float torn = 0.05 + 0.42 * saturate(age * 0.7 - 0.25);
+warp_19=`  // How much of it is there, and how bright.
+warp_20=`  return float2(saturate((a - torn) * 3.2) * saturate(2.4 - age), a * (0.55 + 0.45 * k.y) * (0.45 + 0.55 * saturate(2 - age)));
+warp_21=`}
+warp_22=`// Where in the file a place on a piece is. r: its corner and size there; look: how far the camera moved, slid by the depth.
+warp_23=`float2 place(float2 t, float4 r, float2 look) {
+warp_24=`  float2 a = r.xy + saturate(t) * r.zw;
+warp_25=`  a = r.xy + clamp(t + look * (tex2D(sampler_stepstream_emma_light, a).z - 0.55), 0.004, 0.996) * r.zw;
+warp_26=`  a = r.xy + clamp(t + look * (tex2D(sampler_stepstream_emma_light, a).z - 0.55), 0.004, 0.996) * r.zw;
+warp_27=`  return a;
+warp_28=`}
+warp_29=`// An arm or a wing on its hinge h, turned by a. w0: is this place on it now, w1: is the place it came from.
+warp_30=`shader_body
+warp_31=`{
+warp_32=`  float asp = texsize.x * texsize.w;
+warp_33=`  float2 p = (uv - 0.5) * float2(2 * asp, -2);
+warp_34=`  float2 look = float2(q19 * 0.050, -q8 * 0.040);
+warp_35=`  float4 n1 = tex2D(sampler_noise_hq, uv * float2(0.50, 0.34) + float2(q1 * 0.024 + q19 * 0.02, q1 * 0.010));
+warp_36=`  float4 n2 = tex2D(sampler_noise_hq, uv * float2(1.5, 1.1) + float2(q1 * 0.050, -q1 * 0.045) + n1.xy * 0.25);
+warp_37=`  float side = step(1.5, q21) * step(q21, 2.5);
+warp_38=`  float head = step(2.5, q21);
+warp_39=`  float open = step(q21, 0.5);
+warp_40=`
+warp_41=`  // What hangs in the air: spray and smoke drift up and outwards from the last frame.
+warp_42=`  float2 off = p - float2(q10, q11);
+warp_43=`  float2 back = float2(-0.006, 0.006) + (n1.zw - 0.5) * 0.008 + (n2.xy - 0.5) * 0.005 + off * (0.003 + 0.006 * q3 + 0.016 * q28);
+warp_44=`  float3 old = tex2D(sampler_main, uv - back * float2(0.5 / asp, -0.5) * q9).xyz;
+warp_45=`  float3 light = max(old - 0.004 * q9, 0) * pow(0.88, q9);
 warp_46=`
-warp_47=`  // The line of the sea, with the hill of water he pushes up.
-warp_48=`  float hill = q25 * exp(-(p.x - q10) * (p.x - q10) * 3.2);
-warp_49=`  float line0 = q26 + hill + (0.040 + 0.05 * q18) * sin(p.x * 2.1 - q1 * 1.3) + 0.09 * (n1.w - 0.5) + 0.022 * sin(p.x * 7.0 + q1 * 2.1);
-warp_50=`
-warp_51=`  // The fire of an explosion, and the light it throws.
-warp_52=`  float2 blast = p - float2(q32, q4);
-warp_53=`  float2 ball = blast / (0.55 + 0.75 * (1 - q27)) * float2(0.45, -0.78) + 0.5 + (n2.xy - 0.5) * 0.04;
-warp_54=`  float heat = 0;
-warp_55=`  if (q27 > 0.02 && max(abs(ball.x - 0.5), abs(ball.y - 0.5)) < 0.5) heat = storm(ball).z * (0.20 + 1.15 * q27);
-warp_56=`
-warp_57=`  // Him.
-warp_58=`  float3 him = 0;
-warp_59=`  float m = 0;
-warp_60=`  if (open < 0.5) {
-warp_61=`    float2 foot = float2(0, side > 0.5 ? -0.85 * q12 : 0);
-warp_62=`    float2 f = (foot + turned(off - foot, q13)) / q12;
-warp_63=`    float2 t;
-warp_64=`    float4 r;
-warp_65=`    float2 eye1, eye2;
-warp_66=`    float eyes;
-warp_67=`    float3 fist = 0;
-warp_68=`    float wet = 0;
-warp_69=`    float rip = 0;
-warp_70=`    if (head > 0.5) {
-warp_71=`      // The jaw on its hinge, the arms of his face thrown about, and his skull when it bursts.
-warp_72=`      float2 v = f - float2(0.086, 0.114);
-warp_73=`      float jaw = smoothstep(0.03, -0.12, dot(v, float2(-0.33, 0.94))) * smoothstep(0.12, -0.15, v.x) * smoothstep(-1.2, -0.7, f.y - f.x * 0.2);
-warp_74=`      f = lerp(f, float2(0.086, 0.114) + turned(v, -q29), jaw);
-warp_75=`      float loose = smoothstep(0.25, 1.1, length(f - float2(-0.15, 0.35)));
-warp_76=`      f += loose * float2(0.045 * sin(f.y * 5 + q2 * 1.6) + 0.02 * sin(f.x * 9 - q2 * 2.3), 0.055 * sin(f.x * 4.5 - q2 * 1.4) + 0.02 * sin(f.y * 10 + q2 * 2.1));
-warp_77=`      float2 b = f - float2(-0.10, 0.35);
-warp_78=`      float d = dot(b, b);
-warp_79=`      f -= b * (0.45 * sin(min(q28 * 3.14, 1.57)) * exp(-d * 1.8)) + (n2.zw - 0.5) * 0.16 * q28;
-warp_80=`      rip = q28 * (1.45 - 0.55 * d) - 0.25 - 0.75 * tex2D(sampler_noise_hq, f * 0.23 + 0.3).x - 0.35 * tex2D(sampler_noise_hq, f * 0.9).y;
-warp_81=`      t = float2(f.x / 1.7714, -f.y) * 0.5 + 0.5;
-warp_82=`      r = float4(0, 0.39648, 0.48828, 0.27588);
-warp_83=`      eye1 = float2(-0.269, 0.571); eye2 = eye1; eyes = 12;
-warp_84=`    } else if (side > 0.5) {
-warp_85=`      float2 h;
-warp_86=`      float2 rest = f;
-warp_87=`      {
-warp_88=`        // The claw that reaches out, the head on its neck, the arms of his face.
-warp_89=`        h = float2(-0.62, 0.12);
-warp_90=`        float2 k = h + turned(f - h, q29);
-warp_91=`        rest = lerp(f, k, max(smoothstep(-0.66, -0.84, k.x), smoothstep(-0.70, -0.88, f.x)) * step(f.x, -0.5));
-warp_92=`        h = float2(-0.18, 0.31);
-warp_93=`        rest = lerp(rest, h + turned(f - h, q24), smoothstep(0.52, 0.25, length(f - float2(-0.50, 0.33))) );
-warp_94=`        float low = smoothstep(0.20, -0.35, f.y) * smoothstep(0.42, 0.20, abs(f.x + 0.50)) * smoothstep(-0.75, -0.35, f.y);
-warp_95=`        rest.x += low * (0.07 * sin(f.y * 7 + q2 * 1.7) + 0.03 * sin(f.y * 15 - q2 * 2.6));
-warp_96=`        // The wing beats behind him.
-warp_97=`        float tip = max(f.x - 0.25, 0) * smoothstep(-0.35, 0.1, f.y);
-warp_98=`        rest.y += tip * 0.20 * sin(q1 * 1.4);
-warp_99=`      }
-warp_100=`      // The arm that strikes, on his shoulder.
-warp_101=`      h = float2(0.129, 0.394);
-warp_102=`      float2 arm = h + turned(f - h, q22);
-warp_103=`      arm = (float2(180, 0) + float2(arm.x / 1.5714 + 1, 1 - arm.y) * float2(550, 350) - float2(736, 12)) / float2(316, 230);
-warp_104=`      if (max(abs(arm.x - 0.5), abs(arm.y - 0.5)) < 0.5) {
-warp_105=`        arm = float4(0.69141, 0.72754, 0.30273, 0.22021).xy + arm * float4(0.69141, 0.72754, 0.30273, 0.22021).zw;
-warp_106=`        if (tex2D(sampler_stepstream_emma_light, arm).y > 0.2) fist = float3(arm, 1);
-warp_107=`      }
-warp_108=`      f = rest;
-warp_109=`      t = float2(f.x / 1.5714, -f.y) * 0.5 + 0.5;
-warp_110=`      r = float4(0.49219, 0.39648, 0.50781, 0.32324);
-warp_111=`      eye1 = float2(-0.543, 0.366); eye2 = eye1; eyes = 24;
-warp_112=`      wet = 0.7;
-warp_113=`    } else {
-warp_114=`      // Wings and arms, each on its own hinge; right and left mirror each other.
-warp_115=`      float s = f.x > 0 ? 1 : -1;
-warp_116=`      float2 a = float2(f.x * s, f.y);
-warp_117=`      float2 h = float2(0.46, 0.24);
-warp_118=`      float2 e = h + turned(a - h, q23);
-warp_119=`      float cut = 0.12 - (e.x - 0.45) * 0.5;
-warp_120=`      float w = smoothstep(0.46, 0.80, e.x) * smoothstep(-0.10, 0.10, e.y - cut);
-warp_121=`      float2 f1 = lerp(a, e, w);
-warp_122=`      // The arm turns by less and less towards the leg and the wing, so that nothing tears.
-warp_123=`      h = float2(0.42, 0.18);
-warp_124=`      float2 arm = a - h;
-warp_125=`      float away = abs(atan2(arm.y, arm.x) + 1.01);
-warp_126=`      e = h + turned(arm, clamp(q22 * 0.6, -0.26, 0.26) * smoothstep(0.72, 0.24, away) * smoothstep(0.05, 0.50, length(arm)));
-warp_127=`      f1 = lerp(f1, e, smoothstep(0.75, 0.66, away));
-warp_128=`      f = float2(f1.x * s, f1.y);
-warp_129=`      // The head turns and nods; the arms of his face swing.
-warp_130=`      float top = smoothstep(0.50, 0.20, length(f - float2(0, 0.45)));
-warp_131=`      f = lerp(f, float2(0, 0.25) + turned(f - float2(0, 0.25), q24), top);
-warp_132=`      float low = smoothstep(0.32, -0.40, f.y) * smoothstep(0.58, 0.30, abs(f.x)) * smoothstep(-0.70, -0.45, f.y);
-warp_133=`      f.x += low * (0.060 * sin(f.y * 7 + q2 * 1.5 + f.x * 2) + 0.028 * sin(f.y * 16 - q2 * 2.4 + f.x * 7));
-warp_134=`      f.y += low * 0.030 * sin(f.x * 9 + q2 * 1.9);
-warp_135=`      t = float2(f.x / 2.1356, -f.y) * 0.5 + 0.5;
-warp_136=`      r = float4(0, 0, 0.83984, 0.39307);
-warp_137=`      eye1 = float2(-0.125, 0.471); eye2 = float2(0.102, 0.471); eyes = 30;
-warp_138=`      wet = 1;
-warp_139=`    }
-warp_140=`    if (max(abs(t.x - 0.5), abs(t.y - 0.5)) < 0.5) {
-warp_141=`      float2 a = place(t, r, look * (1 + head));
-warp_142=`      a = lerp(a, fist.xy, fist.z);
-warp_143=`      float3 l = tex2D(sampler_stepstream_emma_light, a).xyz;
-warp_144=`      float3 k = tex2D(sampler_stepstream_emma_shape, a).xyz;
-warp_145=`      m = smoothstep(0.12, 0.42, l.y);
-warp_146=`      float grey = l.x * l.x;
-warp_147=`      float own = saturate(l.y * 2 - 1);
-warp_148=`      float2 n = k.xy * 2 - 1;
-warp_149=`      n = turned(n, -q13 - q22 * fist.z);
-warp_150=`      // Light: a little from above, a cold edge from the sky behind him, lightning, fire, and the wave of every beat.
-warp_151=`      float rim = k.z * k.z;
-warp_152=`      float up = saturate(n.y * 0.8 + 0.35);
-warp_153=`      him = float3(0.26, 0.50, 0.42) * grey * (0.35 + 1.5 * grey) * (0.25 + 0.95 * up + 0.25 * q3);
-warp_154=`      him += float3(0.10, 0.85, 0.70) * rim * (0.20 + 0.65 * saturate(n.y * 0.7 + abs(n.x) * 0.6)) * (0.28 + 0.50 * q3 + 0.9 * q20) * (0.3 + 1.2 * l.x);
-warp_155=`      him += bolt * grey * q20 * (0.35 + 1.3 * saturate(dot(n, normalize(float2(at - p.x, 1.2)))));
-warp_156=`      him += float3(0.75, 1.0, 0.92) * pow(l.x, 7) * (0.8 + 0.8 * q3);
-warp_157=`      float2 to = float2(q32, q4) - p;
-warp_158=`      him += float3(1.0, 0.34, 0.07) * grey * saturate(dot(n, normalize(to)) + 0.35) * q27 * 2.6 / (0.6 + 3.0 * dot(to, to));
-warp_159=`      // Water runs off him.
-warp_160=`      float run = tex2D(sampler_noise_hq, float2(f.x * 0.75, f.y * 0.07 + q1 * 0.16)).x * 0.6 + 0.4 * tex2D(sampler_noise_hq, float2(f.x * 2.1, f.y * 0.16 + q1 * 0.33)).y;
-warp_161=`      him += float3(0.42, 0.85, 0.78) * smoothstep(0.56, 0.74, run) * wet * (0.03 + 0.40 * min(q18, 1)) * (0.35 + up) * (0.6 + 0.8 * q20);
-warp_162=`      // His eyes burn.
-warp_163=`      float2 g1 = (f - eye1) * eyes;
-warp_164=`      float2 g2 = (f - eye2) * eyes;
-warp_165=`      float burn = 0.42 * exp(-dot(g1, g1) * 1.1) + 0.42 * exp(-dot(g2, g2) * 1.1) + 0.09 * exp(-length(g1) * 0.7) + 0.09 * exp(-length(g2) * 0.7);
-warp_166=`      him *= q30;
-warp_167=`      him += (float3(1.0, 0.07, 0.02) * (burn + own * 1.4) + float3(0.9, 0.55, 0.20) * (own * own + burn * burn * 0.5)) * q5;
-warp_168=`      if (rip > 0) m = 0;
-warp_169=`      him += float3(0.35, 1.0, 0.45) * smoothstep(-0.16, 0, rip) * step(0.01, q28) * 1.2;
-warp_170=`    }
-warp_171=`  }
-warp_172=`
-warp_173=`  // The ship: the whole of her, or only her bow when she is close.
-warp_174=`  float3 her = 0;
-warp_175=`  float w = 0;
-warp_176=`  float2 v = turned(p - float2(q14, q15), q17) / q16;
-warp_177=`  float2 t2 = head > 0.5 ? float2(v.x / 0.8889, -v.y) * 0.5 + 0.5 : float2(v.x / 1.5362, -v.y) * 0.5 + 0.5;
-warp_178=`  if (max(abs(t2.x - 0.5), abs(t2.y - 0.5)) < 0.5) {
-warp_179=`    float4 r = head > 0.5 ? float4(0.43945, 0.72363, 0.24414, 0.27441) : float4(0, 0.72168, 0.42725, 0.27832);
-warp_180=`    float2 a = place(t2, r, look * 0.7);
-warp_181=`    float3 l = tex2D(sampler_stepstream_emma_light, a).xyz;
-warp_182=`    float3 k = tex2D(sampler_stepstream_emma_shape, a).xyz;
-warp_183=`    w = smoothstep(0.10, 0.40, l.y) * (1 - head * step(20.48, q1));
-warp_184=`    float own = saturate(l.y * 2 - 1);
-warp_185=`    float2 n = turned(k.xy * 2 - 1, -q17);
-warp_186=`    her = float3(0.30, 0.66, 0.60) * l.x * (0.25 + l.x) * (0.60 - 0.18 * head) * (0.55 + 0.9 * saturate(n.y + 0.3) + 0.3 * q3);
-warp_187=`    her += float3(0.10, 0.75, 0.62) * k.z * k.z * (0.10 + 0.30 * q3 + 0.8 * q20) * (0.25 + l.x);
-warp_188=`    her += bolt * l.x * l.x * q20 * (0.4 + saturate(n.y));
-warp_189=`    float2 to = float2(q32, q4) - p;
-warp_190=`    her += float3(1.0, 0.34, 0.07) * l.x * l.x * q27 * 2.4 / (0.4 + 4.0 * dot(to, to));
-warp_191=`    her += (float3(1.0, 0.10, 0.03) * own + float3(0.8, 0.45, 0.12) * own * own) * (1.0 + 0.7 * q3);
-warp_192=`  }
-warp_193=`  // Smoke out of her funnel, and the red of her lamps in it.
-warp_194=`  float2 stack = v - float2(0.174, 0.40);
-warp_195=`  if (head < 0.5 && stack.y > -0.05) {
-warp_196=`    float wide = 0.07 + 0.20 * stack.y;
-warp_197=`    float drift = stack.x + 0.55 * stack.y * (1 + 0.3 * sin(q1 * 0.7)) + (n1.x - 0.5) * 0.5 * stack.y;
-warp_198=`    float puff = smoothstep(1.2, 0.2, abs(drift) / wide) * smoothstep(-0.05, 0.05, stack.y) * smoothstep(1.9, 0.5, stack.y) * smoothstep(0.38, 0.62, 0.6 * tex2D(sampler_noise_hq, float2(drift * 0.35, stack.y * 0.22 - q1 * 0.20)).x + 0.4 * n2.x);
-warp_199=`    if (side > 0.5 || open > 0.5) c = lerp(c, float3(0.010, 0.020, 0.022) + float3(0.9, 0.22, 0.05) * exp(-stack.y * 5) * (0.25 + 0.4 * q3), 0.85 * puff);
-warp_200=`  }
-warp_201=`
-warp_202=`  // Who is in front: in the fight his claw comes over her; else she is nearer.
-warp_203=`  if (side > 0.5 || (head > 0.5 && q28 < 0.02)) { c = lerp(c, her, w); c = lerp(c, him, m); }
-warp_204=`  else { c = lerp(c, him, m); c = lerp(c, her, w); }
-warp_205=`  solid = max(m, w);
-warp_206=`
-warp_207=`  // His skull burst: a green cloud and drops, thrown out and then drawn back.
-warp_208=`  if (q28 > 0.01) {
-warp_209=`    float2 b = off / q12 - float2(-0.10, 0.35);
-warp_210=`    float far = length(b);
-warp_211=`    float2 g = turned(b, 0.25 * q28) / (0.35 + 1.75 * q28) * float2(0.45, -0.78) + 0.5 + (n2.zw - 0.5) * 0.03;
-warp_212=`    float gas = max(abs(g.x - 0.5), abs(g.y - 0.5)) < 0.5 ? storm(g).z * saturate(q28 * 5) : 0;
-warp_213=`    c = lerp(c, lerp(float3(0.01, 0.16, 0.12), float3(0.30, 0.90, 0.44), gas * gas) * (0.10 + 0.95 * gas) * (1 - 0.55 * smoothstep(0.35, 1, q28)), saturate(gas * 2.0));
-warp_214=`    c += float3(0.45, 1.0, 0.55) * exp(-far * far * 7) * (1 - q28) * q28 * 1.6;
-warp_215=`  }
-warp_216=`
-warp_217=`  // Fire over it all.
-warp_218=`  if (heat > 0.02) { c = lerp(c, fire(heat), saturate(heat * 1.8)); solid *= 1 - saturate(heat * 2); }
-warp_219=`
-warp_220=`  // The sea, and what is thrown up out of it.
-warp_221=`  float under = smoothstep(0.004, -0.004, p.y - line0);
-warp_222=`  float deep = saturate((line0 - p.y) * 1.1);
-warp_223=`  if (under > 0.01) {
-warp_224=`    float3 body = lerp(float3(0.008, 0.040, 0.040), float3(0.0, 0.010, 0.014), deep);
-warp_225=`    float flow = 0.42 / (0.10 + max(line0 - p.y, 0));
-warp_226=`    float glint = waves(float2(p.x * (0.16 + 0.10 * flow) + q1 * 0.02 + look.x, 0.30 * flow + q1 * 0.05) + (n2.xy - 0.5) * 0.03);
-warp_227=`    float3 sea = body + c * 0.35 * exp(-deep * 5) + float3(0.10, 0.50, 0.42) * glint * glint * (0.30 + 0.30 * q3 + 1.5 * q20) * (1 - deep * 0.4);
-warp_228=`    sea += float3(0.10, 0.45, 0.38) * hill * 0.6 * glint * glint;
-warp_229=`    sea += float3(1.0, 0.30, 0.06) * q27 * exp(-abs(p.x - q32) * 2.5) * glint * glint * 1.2;
-warp_230=`    // Before he comes, two eyes open down there and rise.
-warp_231=`    if (open > 0.5) {
-warp_232=`      float up = saturate((q1 - 1.0) / 3.2);
-warp_233=`      float2 e = float2(abs(p.x - q10) - 0.24 - 0.14 * up, p.y + 0.72 - 0.34 * up * up) + (n2.xy - 0.5) * 0.10;
-warp_234=`      e.y -= 0.35 * e.x;
-warp_235=`      sea += float3(1.0, 0.06, 0.015) * (exp(-dot(e * float2(6, 13), e * float2(6, 13))) * 1.6 + 0.30 * exp(-length(e) * 3.2)) * q5;
-warp_236=`    }
-warp_237=`    c = lerp(c, sea, under);
-warp_238=`    solid = lerp(solid, 0.55, under);
-warp_239=`  }
-warp_240=`  c += float3(0.35, 0.85, 0.78) * exp(-abs(p.y - line0) * 45) * (0.06 + 0.35 * n2.x * n2.x + 0.5 * q20);
-warp_241=`
-warp_242=`  // Walls of water round his legs, or round her where he struck.
-warp_243=`  if (q18 > 0.01 && head < 0.5 && open < 0.5) {
-warp_244=`    float2 b = p - float2(side > 0.5 ? lerp(q32, q10, saturate(0.5 + p.x)) : q10, q26 - 0.12);
-warp_245=`    float tall = (side > 0.5 ? 0.85 : 1.35) * q18 * q12;
-warp_246=`    float wide = (side > 0.5 ? 1.0 : 1.9) * (0.55 + 0.45 * q12);
-warp_247=`    float2 k = float2(b.x / wide * 0.5 + 0.5, 1 - b.y / (tall * 1.25 + 0.05)) + (n2.xy - 0.5) * 0.05;
-warp_248=`    float sheet = b.y > -0.05 && k.y > 0.01 ? storm(float2(k.x, min(k.y, 0.99))).y * step(abs(k.x - 0.5), 0.5) : 0;
-warp_249=`    k = float2(0.5 - (b.x + 0.35) / (wide * 1.3) * 0.5, 1 - b.y / (tall * 0.8 + 0.05)) + (n2.zw - 0.5) * 0.05;
-warp_250=`    sheet = max(sheet, b.y > -0.05 && k.y > 0.01 ? storm(float2(k.x, min(k.y, 0.99))).y * step(abs(k.x - 0.5), 0.5) * 0.8 : 0);
-warp_251=`    float streak = tex2D(sampler_noise_hq, float2(b.x * 1.1 + 0.2 * n2.x, b.y * 0.28 - q1 * 0.22)).x * 0.6 + 0.4 * tex2D(sampler_noise_hq, float2(b.x * 3.1, b.y * 0.8 - q1 * 0.5)).y;
-warp_252=`    float wall = saturate(sheet * 1.5) * saturate(q18 * 5) * smoothstep(-0.06, 0.02, b.y);
-warp_253=`    float3 foam = float3(0.30, 0.62, 0.58) * (0.06 + 1.15 * sheet * sheet) * (0.55 + 0.9 * streak * streak) * (0.55 + 0.3 * q3 + 1.1 * q20) + float3(1.0, 0.32, 0.07) * q27 * 0.5 * exp(-dot(blast, blast) * 4);
-warp_254=`    // He breaks through it: on him only the lower part of it is in front.
-warp_255=`    wall *= lerp(1, smoothstep(0.55, 0.05, b.y / (tall + 0.05)), m);
-warp_256=`    foam += float3(1.0, 0.05, 0.02) * 0.55 * exp(-length(off - float2(0, 0.47 * q12)) * 2.4) * q5 * (1 - side) * min(q18, 1);
-warp_257=`    c = lerp(c, foam, saturate(wall) * 0.90);
-warp_258=`    solid *= 1 - 0.7 * wall;
-warp_259=`  }
-warp_260=`
-warp_261=`  // Waves in front, each nearer and darker.
-warp_262=`  if (head < 0.5) for (int i = 0; i < 3; i++) {
-warp_263=`    float z = 1 + i;
-warp_264=`    float2 wn = tex2D(sampler_noise_hq, float2(p.x * (0.20 / z) + q1 * (0.030 + 0.02 * i) + i * 0.37 + q19 * 0.03 * z, 0.13 * i + q1 * 0.008)).xy;
-warp_265=`    float crest = q26 - 0.09 * z * z * 0.75 - 0.05 + hill * (0.7 - 0.25 * i) + (0.05 + 0.035 * i + 0.05 * q18) * sin(p.x * (2.4 / z) + q1 * (1.0 + 0.25 * i) + i * 2.0) + (wn.x - 0.5) * (0.18 + 0.08 * i) + 0.05 * (waves(float2(p.x * 0.5 / z + q1 * (0.03 + 0.02 * i) + i * 0.3, 0.3 + 0.2 * i)) - 0.3);
-warp_266=`    float d = p.y - crest;
-warp_267=`    if (d < 0) {
-warp_268=`      float fm = waves(float2(p.x * 0.34 / z + q1 * (0.03 + 0.02 * i) + i * 0.37 + wn.y * 0.05, -d * 0.62 / z + i * 0.31 + (wn.x - 0.5) * 0.15));
-warp_269=`      float top = exp(d * 9 / z);
-warp_270=`      float3 water = float3(0.001, 0.010, 0.011) + float3(0.13, 0.52, 0.46) * fm * (0.12 + fm) * (0.12 + 0.85 * top) * (0.60 + 0.4 * q3 + 1.5 * q20);
-warp_271=`      water += float3(1.0, 0.28, 0.05) * top * fm * fm * (q27 * 0.9 * exp(-abs(p.x - q32) * 1.8));
-warp_272=`      c = lerp(c, water, open > 0.5 ? 0.50 : 0.94);
-warp_273=`      solid = 0.6;
-warp_274=`    }
-warp_275=`  }
-warp_276=`
-warp_277=`  // Splinters and drops torn loose when it hits.
-warp_278=`  float burst = max(q27, max(q28 * (1 - q28) * 3, min(q18, 1) * 0.5) * (1 - open));
-warp_279=`  if (burst > 0.03) for (int j = 0; j < 2; j++) {
-warp_280=`    float2 q = (p + look * 4 * (1 + j)) * (4.0 + 3.0 * j) + float2(-q1 * 0.4, q1 * (0.9 - 2.6 * burst));
-warp_281=`    float2 cell = floor(q);
-warp_282=`    float4 h = frac(sin(float4(dot(cell, float2(127.1, 311.7)), dot(cell, float2(269.5, 183.3)), dot(cell, float2(419.2, 371.9)), dot(cell, float2(57.3, 91.7)))) * 43758.5453);
-warp_283=`    float2 o = frac(q) - 0.25 - 0.5 * h.xy;
-warp_284=`    float drop = step(1 - 0.55 * burst, h.z) * smoothstep(0.050 + 0.05 * h.w, 0.02, length(o * float2(1.6, 0.8)));
-warp_285=`    c = lerp(c, q27 > 0.1 && h.w > 0.5 ? float3(1.0, 0.45, 0.10) : lerp(float3(0.35, 0.70, 0.64), float3(0.25, 0.95, 0.42), step(0.01, q28)), drop * 0.8);
-warp_286=`  }
-warp_287=`
-warp_288=`  float stay = solid * 0.10 + (1 - solid) * 0.80;
-warp_289=`  ret = saturate(lerp(c, max(c, light), stay) * lerp(0.6, 1, q31));
-warp_290=`}
+warp_47=`  // The night: cloud, a sick light behind him, lightning.
+warp_48=`  float2 from = p - float2(q10 * 0.7, max(q11, -0.35) + 0.42);
+warp_49=`  float2 sky = turned(from, 0.05 * sin(q1 * 0.21)) * float2(0.25, -0.40) / (1.05 + 0.012 * q1) + look * 0.5 + (n1.xy - 0.5) * 0.05 + (n2.xy - 0.5) * 0.012;
+warp_50=`  float cloud = storm(sky + 0.5).x;
+warp_51=`  float halo = exp(-dot(from, from) * 0.55);
+warp_52=`  float3 bolt = float3(0.50, 0.95, 0.86);
+warp_53=`  float3 c = float3(0.05, 0.42, 0.36) * cloud * (0.16 + 0.80 * halo) * (0.55 + 0.35 * q3) + bolt * (0.03 + cloud) * q20 * (0.30 + 0.5 * halo);
+warp_54=`  float2 jag = tex2D(sampler_noise_hq, float2(q6 * 7.3, p.y * 0.10 + q6)).xy + 0.35 * tex2D(sampler_noise_hq, float2(q6 * 3.1, p.y * 0.55)).xy;
+warp_55=`  float at = (q6 * 2 - 1) * asp * 0.95 + (jag.x - 0.67) * 1.6;
+warp_56=`  c += bolt * q20 * q20 * 0.012 / (abs(p.x - at) + 0.006) * smoothstep(-0.4, 0.2, p.y - q26);
+warp_57=`  float solid = 0;
+warp_58=`
+warp_59=`  // The line of the sea, with the hill of water he pushes up.
+warp_60=`  float hill = q25 * exp(-(p.x - q10) * (p.x - q10) * 3.2);
+warp_61=`  float line0 = q26 + hill + (0.040 + 0.05 * q18) * sin(p.x * 2.1 - q1 * 1.3) + 0.09 * (n1.w - 0.5) + 0.022 * sin(p.x * 7.0 + q1 * 2.1);
+warp_62=`
+warp_63=`  // Where the blow fell. From the front it is both his claws, one a moment after the other.
+warp_64=`  float front = step(0.5, q21) * step(q21, 1.5);
+warp_65=`  float both = front * step(0.5, q32);
+warp_66=`  float which = both > 0.5 && p.x < q10 ? -1 : 1;
+warp_67=`  float2 blow = p - float2(front > 0.5 ? q10 + which * q32 * q12 : q32, head > 0.5 ? -1.05 : line0 - 0.10);
+warp_68=`  float age = q4 - both * 0.09 * saturate(which);
+warp_69=`  float gleam = q27 * exp(-age * 2.2);
+warp_70=`
+warp_71=`  // Him.
+warp_72=`  float3 him = 0;
+warp_73=`  float m = 0;
+warp_74=`  if (open < 0.5) {
+warp_75=`    float2 foot = float2(0, side > 0.5 ? -0.85 * q12 : 0);
+warp_76=`    float2 f = (foot + turned(off - foot, q13)) / q12;
+warp_77=`    float2 t;
+warp_78=`    float4 r;
+warp_79=`    float2 eye1, eye2;
+warp_80=`    float eyes;
+warp_81=`    float3 fist = 0;
+warp_82=`    float wet = 0;
+warp_83=`    float rip = 0;
+warp_84=`    if (head > 0.5) {
+warp_85=`      // The jaw on its hinge, the arms of his face thrown about, and his skull when it bursts.
+warp_86=`      float2 v = f - float2(0.086, 0.114);
+warp_87=`      float jaw = smoothstep(0.03, -0.12, dot(v, float2(-0.33, 0.94))) * smoothstep(0.12, -0.15, v.x) * smoothstep(-1.2, -0.7, f.y - f.x * 0.2);
+warp_88=`      f = lerp(f, float2(0.086, 0.114) + turned(v, -q29), jaw);
+warp_89=`      float loose = smoothstep(0.25, 1.1, length(f - float2(-0.15, 0.35)));
+warp_90=`      f += loose * float2(0.045 * sin(f.y * 5 + q2 * 1.6) + 0.02 * sin(f.x * 9 - q2 * 2.3), 0.055 * sin(f.x * 4.5 - q2 * 1.4) + 0.02 * sin(f.y * 10 + q2 * 2.1));
+warp_91=`      float2 b = f - float2(-0.10, 0.35);
+warp_92=`      float d = dot(b, b);
+warp_93=`      f -= b * (0.45 * sin(min(q28 * 3.14, 1.57)) * exp(-d * 1.8)) + (n2.zw - 0.5) * 0.16 * q28;
+warp_94=`      rip = q28 * (1.45 - 0.55 * d) - 0.25 - 0.75 * tex2D(sampler_noise_hq, f * 0.23 + 0.3).x - 0.35 * tex2D(sampler_noise_hq, f * 0.9).y;
+warp_95=`      t = float2(f.x / 1.7714, -f.y) * 0.5 + 0.5;
+warp_96=`      r = float4(0, 0.39648, 0.48828, 0.27588);
+warp_97=`      eye1 = float2(-0.269, 0.571); eye2 = eye1; eyes = 12;
+warp_98=`    } else if (side > 0.5) {
+warp_99=`      float2 h;
+warp_100=`      float2 rest = f;
+warp_101=`      {
+warp_102=`        // The claw that reaches out, the head on its neck, the arms of his face.
+warp_103=`        h = float2(-0.62, 0.12);
+warp_104=`        float2 k = h + turned(f - h, q29);
+warp_105=`        rest = lerp(f, k, max(smoothstep(-0.66, -0.84, k.x), smoothstep(-0.70, -0.88, f.x)) * step(f.x, -0.5));
+warp_106=`        h = float2(-0.18, 0.31);
+warp_107=`        rest = lerp(rest, h + turned(f - h, q24), smoothstep(0.52, 0.25, length(f - float2(-0.50, 0.33))) );
+warp_108=`        float low = smoothstep(0.20, -0.35, f.y) * smoothstep(0.42, 0.20, abs(f.x + 0.50)) * smoothstep(-0.75, -0.35, f.y);
+warp_109=`        rest.x += low * (0.07 * sin(f.y * 7 + q2 * 1.7) + 0.03 * sin(f.y * 15 - q2 * 2.6));
+warp_110=`        // The wing beats behind him.
+warp_111=`        float tip = max(f.x - 0.25, 0) * smoothstep(-0.35, 0.1, f.y);
+warp_112=`        rest.y += tip * 0.20 * sin(q1 * 1.4);
+warp_113=`      }
+warp_114=`      // The arm that strikes, on his shoulder.
+warp_115=`      h = float2(0.129, 0.394);
+warp_116=`      float2 arm = h + turned(f - h, q22);
+warp_117=`      arm = (float2(180, 0) + float2(arm.x / 1.5714 + 1, 1 - arm.y) * float2(550, 350) - float2(736, 12)) / float2(316, 230);
+warp_118=`      if (max(abs(arm.x - 0.5), abs(arm.y - 0.5)) < 0.5) {
+warp_119=`        arm = float4(0.69141, 0.72754, 0.30273, 0.22021).xy + arm * float4(0.69141, 0.72754, 0.30273, 0.22021).zw;
+warp_120=`        if (tex2D(sampler_stepstream_emma_light, arm).y > 0.2) fist = float3(arm, 1);
+warp_121=`      }
+warp_122=`      f = rest;
+warp_123=`      t = float2(f.x / 1.5714, -f.y) * 0.5 + 0.5;
+warp_124=`      r = float4(0.49219, 0.39648, 0.50781, 0.32324);
+warp_125=`      eye1 = float2(-0.543, 0.366); eye2 = eye1; eyes = 24;
+warp_126=`      wet = 0.7;
+warp_127=`    } else {
+warp_128=`      // Wings and arms, each on its own hinge; right and left mirror each other.
+warp_129=`      float s = f.x > 0 ? 1 : -1;
+warp_130=`      float2 a = float2(f.x * s, f.y);
+warp_131=`      float2 h = float2(0.46, 0.24);
+warp_132=`      float2 e = h + turned(a - h, q23);
+warp_133=`      float cut = 0.12 - (e.x - 0.45) * 0.5;
+warp_134=`      float w = smoothstep(0.46, 0.80, e.x) * smoothstep(-0.10, 0.10, e.y - cut);
+warp_135=`      float2 f1 = lerp(a, e, w);
+warp_136=`      // The arm turns by less and less towards the leg and the wing, so that nothing tears.
+warp_137=`      h = float2(0.42, 0.18);
+warp_138=`      float2 arm = a - h;
+warp_139=`      float away = abs(atan2(arm.y, arm.x) + 1.01);
+warp_140=`      e = h + turned(arm, clamp(q22 * 0.6, -0.26, 0.26) * smoothstep(0.72, 0.24, away) * smoothstep(0.05, 0.50, length(arm)));
+warp_141=`      f1 = lerp(f1, e, smoothstep(0.75, 0.66, away));
+warp_142=`      f = float2(f1.x * s, f1.y);
+warp_143=`      // The head turns and nods; the arms of his face swing.
+warp_144=`      float top = smoothstep(0.50, 0.20, length(f - float2(0, 0.45)));
+warp_145=`      f = lerp(f, float2(0, 0.25) + turned(f - float2(0, 0.25), q24), top);
+warp_146=`      float low = smoothstep(0.32, -0.40, f.y) * smoothstep(0.58, 0.30, abs(f.x)) * smoothstep(-0.70, -0.45, f.y);
+warp_147=`      f.x += low * (0.060 * sin(f.y * 7 + q2 * 1.5 + f.x * 2) + 0.028 * sin(f.y * 16 - q2 * 2.4 + f.x * 7));
+warp_148=`      f.y += low * 0.030 * sin(f.x * 9 + q2 * 1.9);
+warp_149=`      t = float2(f.x / 2.1356, -f.y) * 0.5 + 0.5;
+warp_150=`      r = float4(0, 0, 0.83984, 0.39307);
+warp_151=`      eye1 = float2(-0.125, 0.471); eye2 = float2(0.102, 0.471); eyes = 30;
+warp_152=`      wet = 1;
+warp_153=`    }
+warp_154=`    if (max(abs(t.x - 0.5), abs(t.y - 0.5)) < 0.5) {
+warp_155=`      float2 a = place(t, r, look * (1 + head));
+warp_156=`      a = lerp(a, fist.xy, fist.z);
+warp_157=`      float3 l = tex2D(sampler_stepstream_emma_light, a).xyz;
+warp_158=`      float3 k = tex2D(sampler_stepstream_emma_shape, a).xyz;
+warp_159=`      m = smoothstep(0.12, 0.42, l.y);
+warp_160=`      float grey = l.x * l.x;
+warp_161=`      float own = saturate(l.y * 2 - 1);
+warp_162=`      float2 n = k.xy * 2 - 1;
+warp_163=`      n = turned(n, -q13 - q22 * fist.z);
+warp_164=`      // Light: a little from above, a cold edge from the sky behind him, lightning, fire, and the wave of every beat.
+warp_165=`      float rim = k.z * k.z;
+warp_166=`      float up = saturate(n.y * 0.8 + 0.35);
+warp_167=`      him = float3(0.26, 0.50, 0.42) * grey * (0.35 + 1.5 * grey) * (0.25 + 0.95 * up + 0.25 * q3);
+warp_168=`      him += float3(0.10, 0.85, 0.70) * rim * (0.20 + 0.65 * saturate(n.y * 0.7 + abs(n.x) * 0.6)) * (0.28 + 0.50 * q3 + 0.9 * q20) * (0.3 + 1.2 * l.x);
+warp_169=`      him += bolt * grey * q20 * (0.35 + 1.3 * saturate(dot(n, normalize(float2(at - p.x, 1.2)))));
+warp_170=`      him += float3(0.75, 1.0, 0.92) * pow(l.x, 7) * (0.8 + 0.8 * q3);
+warp_171=`      float2 to = float2(0, 0.25) - blow;
+warp_172=`      him += float3(0.34, 0.80, 0.74) * grey * saturate(dot(n, normalize(to)) + 0.35) * gleam * 1.5 / (0.6 + 3.0 * dot(to, to));
+warp_173=`      // Water runs off him.
+warp_174=`      float run = tex2D(sampler_noise_hq, float2(f.x * 0.75, f.y * 0.07 + q1 * 0.16)).x * 0.6 + 0.4 * tex2D(sampler_noise_hq, float2(f.x * 2.1, f.y * 0.16 + q1 * 0.33)).y;
+warp_175=`      him += float3(0.42, 0.85, 0.78) * smoothstep(0.56, 0.74, run) * wet * (0.03 + 0.40 * min(q18, 1)) * (0.35 + up) * (0.6 + 0.8 * q20);
+warp_176=`      // His eyes burn.
+warp_177=`      float2 g1 = (f - eye1) * eyes;
+warp_178=`      float2 g2 = (f - eye2) * eyes;
+warp_179=`      float burn = 0.42 * exp(-dot(g1, g1) * 1.1) + 0.42 * exp(-dot(g2, g2) * 1.1) + 0.09 * exp(-length(g1) * 0.7) + 0.09 * exp(-length(g2) * 0.7);
+warp_180=`      him *= q30;
+warp_181=`      him += (float3(1.0, 0.07, 0.02) * (burn + own * 1.4) + float3(0.9, 0.55, 0.20) * (own * own + burn * burn * 0.5)) * q5 * saturate(1 - q28 * 3);
+warp_182=`      if (rip > 0) m = 0;
+warp_183=`      him += float3(0.35, 1.0, 0.45) * smoothstep(-0.16, 0, rip) * step(0.01, q28) * 0.35;
+warp_184=`    }
+warp_185=`  }
+warp_186=`
+warp_187=`  // The ship: the whole of her, or only her bow when she is close.
+warp_188=`  float3 her = 0;
+warp_189=`  float w = 0;
+warp_190=`  float2 v = turned(p - float2(q14, q15), q17) / q16;
+warp_191=`  float2 t2 = head > 0.5 ? float2(v.x / 0.8889, -v.y) * 0.5 + 0.5 : float2(v.x / 1.5362, -v.y) * 0.5 + 0.5;
+warp_192=`  if (max(abs(t2.x - 0.5), abs(t2.y - 0.5)) < 0.5) {
+warp_193=`    float4 r = head > 0.5 ? float4(0.43945, 0.72363, 0.24414, 0.27441) : float4(0, 0.72168, 0.42725, 0.27832);
+warp_194=`    float2 a = place(t2, r, look * 0.7);
+warp_195=`    float3 l = tex2D(sampler_stepstream_emma_light, a).xyz;
+warp_196=`    float3 k = tex2D(sampler_stepstream_emma_shape, a).xyz;
+warp_197=`    w = smoothstep(0.10, 0.40, l.y) * (1 - head * step(20.48, q1));
+warp_198=`    float own = saturate(l.y * 2 - 1);
+warp_199=`    float2 n = turned(k.xy * 2 - 1, -q17);
+warp_200=`    her = float3(0.30, 0.66, 0.60) * (1 + 0.7 * side) * l.x * (0.25 + l.x) * (0.60 - 0.18 * head) * (0.55 + 0.9 * saturate(n.y + 0.3) + 0.3 * q3);
+warp_201=`    her += float3(0.10, 0.75, 0.62) * k.z * k.z * (0.10 + 0.30 * q3 + 0.8 * q20) * (0.25 + l.x);
+warp_202=`    her += bolt * l.x * l.x * q20 * (0.4 + saturate(n.y));
+warp_203=`    float2 to = float2(0, 0.25) - blow;
+warp_204=`    her += float3(0.34, 0.80, 0.74) * l.x * l.x * gleam * 1.3 / (0.4 + 4.0 * dot(to, to));
+warp_205=`    her += (float3(1.0, 0.10, 0.03) * own + float3(0.8, 0.45, 0.12) * own * own) * (1.0 + 0.7 * q3);
+warp_206=`  }
+warp_207=`  // Smoke out of her funnel, and the red of her lamps in it.
+warp_208=`  float2 stack = v - float2(0.174, 0.40);
+warp_209=`  if (head < 0.5 && stack.y > -0.05) {
+warp_210=`    float wide = 0.07 + 0.20 * stack.y;
+warp_211=`    float drift = stack.x + 0.55 * stack.y * (1 + 0.3 * sin(q1 * 0.7)) + (n1.x - 0.5) * 0.5 * stack.y;
+warp_212=`    float puff = smoothstep(1.2, 0.2, abs(drift) / wide) * smoothstep(-0.05, 0.05, stack.y) * smoothstep(1.9, 0.5, stack.y) * smoothstep(0.38, 0.62, 0.6 * tex2D(sampler_noise_hq, float2(drift * 0.35, stack.y * 0.22 - q1 * 0.20)).x + 0.4 * n2.x);
+warp_213=`    if (side > 0.5 || open > 0.5) c = lerp(c, float3(0.010, 0.020, 0.022) + float3(0.22, 0.06, 0.02) * exp(-stack.y * 7) * (0.25 + 0.4 * q3), 0.85 * puff);
+warp_214=`  }
+warp_215=`
+warp_216=`  // Who is in front: in the fight his claw comes over her; else she is nearer.
+warp_217=`  if (side > 0.5 || (head > 0.5 && q28 < 0.02)) { c = lerp(c, her, w); c = lerp(c, him, m); }
+warp_218=`  else { c = lerp(c, him, m); c = lerp(c, her, w); }
+warp_219=`  solid = max(m, w);
+warp_220=`
+warp_221=`  // His skull burst: a green cloud and drops, thrown out and then drawn back.
+warp_222=`  if (q28 > 0.01) {
+warp_223=`    float2 b = off / q12 - float2(-0.10, 0.35);
+warp_224=`    float far = length(b);
+warp_225=`    float2 g = turned(b, 0.25 * q28) / (0.35 + 1.75 * q28) * float2(0.45, -0.78) + 0.5 + (n2.zw - 0.5) * 0.03;
+warp_226=`    float gas = max(abs(g.x - 0.5), abs(g.y - 0.5)) < 0.5 ? storm(g).z * saturate(q28 * 5) : 0;
+warp_227=`    c = lerp(c, lerp(float3(0.01, 0.16, 0.12), float3(0.30, 0.90, 0.44), gas * gas) * (0.10 + 0.42 * gas) * (1 - 0.45 * smoothstep(0.35, 1, q28)), saturate(gas * 2.0));
+warp_228=`    c += float3(0.45, 1.0, 0.55) * exp(-far * far * 7) * (1 - q28) * q28 * 0.35;
+warp_229=`  }
+warp_230=`
+warp_231=`  // The sea, and what is thrown up out of it.
+warp_232=`  float under = smoothstep(0.004, -0.004, p.y - line0);
+warp_233=`  float deep = saturate((line0 - p.y) * 1.1);
+warp_234=`  if (under > 0.01) {
+warp_235=`    float3 body = lerp(float3(0.008, 0.040, 0.040), float3(0.0, 0.010, 0.014), deep);
+warp_236=`    float flow = 0.42 / (0.10 + max(line0 - p.y, 0));
+warp_237=`    float glint = waves(float2(p.x * (0.16 + 0.10 * flow) + q1 * 0.02 + look.x, 0.30 * flow + q1 * 0.05) + (n2.xy - 0.5) * 0.03);
+warp_238=`    float3 sea = body + c * 0.35 * exp(-deep * 5) + float3(0.10, 0.50, 0.42) * glint * glint * (0.30 + 0.30 * q3 + 1.5 * q20) * (1 - deep * 0.4);
+warp_239=`    sea += float3(0.10, 0.45, 0.38) * hill * 0.6 * glint * glint;
+warp_240=`    sea += float3(0.30, 0.75, 0.68) * gleam * exp(-abs(blow.x) * 2.2) * glint * 0.7;
+warp_241=`    // Before he comes, two eyes open down there and rise.
+warp_242=`    if (open > 0.5) {
+warp_243=`      float up = saturate((q1 - 1.0) / 3.2);
+warp_244=`      float2 e = float2(abs(p.x - q10) - 0.24 - 0.14 * up, p.y + 0.72 - 0.34 * up * up) + (n2.xy - 0.5) * 0.10;
+warp_245=`      e.y -= 0.35 * e.x;
+warp_246=`      sea += float3(1.0, 0.06, 0.015) * (exp(-dot(e * float2(6, 13), e * float2(6, 13))) * 1.6 + 0.30 * exp(-length(e) * 3.2)) * q5;
+warp_247=`    }
+warp_248=`    c = lerp(c, sea, under);
+warp_249=`    solid = lerp(solid, 0.55, under);
+warp_250=`  }
+warp_251=`  c += float3(0.35, 0.85, 0.78) * exp(-abs(p.y - line0) * 45) * (0.06 + 0.35 * n2.x * n2.x + 0.5 * q20);
+warp_252=`
+warp_253=`  // Walls of water round his legs, or round her where he struck.
+warp_254=`  if (q18 > 0.01 && head < 0.5 && open < 0.5) {
+warp_255=`    float2 b = p - float2(side > 0.5 ? q10 : q10, q26 - 0.12);
+warp_256=`    float tall = (side > 0.5 ? 0.85 : 1.35) * q18 * q12;
+warp_257=`    float wide = (side > 0.5 ? 1.0 : 1.9) * (0.55 + 0.45 * q12);
+warp_258=`    float2 k = float2(b.x / wide * 0.5 + 0.5, 1 - b.y / (tall * 1.25 + 0.05)) + (n2.xy - 0.5) * 0.05;
+warp_259=`    float sheet = b.y > -0.05 && k.y > 0.01 ? storm(float2(k.x, min(k.y, 0.99))).y * step(abs(k.x - 0.5), 0.5) : 0;
+warp_260=`    k = float2(0.5 - (b.x + 0.35) / (wide * 1.3) * 0.5, 1 - b.y / (tall * 0.8 + 0.05)) + (n2.zw - 0.5) * 0.05;
+warp_261=`    sheet = max(sheet, b.y > -0.05 && k.y > 0.01 ? storm(float2(k.x, min(k.y, 0.99))).y * step(abs(k.x - 0.5), 0.5) * 0.8 : 0);
+warp_262=`    float streak = tex2D(sampler_noise_hq, float2(b.x * 1.1 + 0.2 * n2.x, b.y * 0.28 - q1 * 0.22)).x * 0.6 + 0.4 * tex2D(sampler_noise_hq, float2(b.x * 3.1, b.y * 0.8 - q1 * 0.5)).y;
+warp_263=`    float wall = saturate(sheet * 1.5) * saturate(q18 * 5) * smoothstep(-0.06, 0.02, b.y);
+warp_264=`    float3 foam = float3(0.30, 0.62, 0.58) * (0.06 + 1.15 * sheet * sheet) * (0.55 + 0.9 * streak * streak) * (0.55 + 0.3 * q3 + 1.1 * q20);
+warp_265=`    // He breaks through it: on him only the lower part of it is in front.
+warp_266=`    wall *= lerp(1, smoothstep(0.55, 0.05, b.y / (tall + 0.05)), m);
+warp_267=`    foam += float3(1.0, 0.05, 0.02) * (0.10 + 0.8 * sheet * streak) * 0.5 * exp(-length(off - float2(0, 0.47 * q12)) * 2.4) * q5 * (1 - side) * min(q18, 1);
+warp_268=`    c = lerp(c, foam, saturate(wall) * 0.90);
+warp_269=`    solid *= 1 - 0.7 * wall;
+warp_270=`  }
+warp_271=`
+warp_272=`  if (open < 0.5) {
+warp_273=`    float inner = both > 0.5 ? smoothstep(0.02, 0.45, abs(p.x - q10)) : 1;
+warp_274=`    // The blow itself: a column, and a fan to both sides of it. On him only its lower part is in front.
+warp_275=`    float flip = frac((q1 - q4) * 1.7) > 0.5 ? which : -which;
+warp_276=`    float2 b = float2(blow.x * flip, blow.y) + (n2.xy - 0.5) * 0.05;
+warp_277=`    float big = (front > 0.5 ? 0.85 * q12 : head > 0.5 ? 1.25 : 1.15);
+warp_278=`    float hard = min(q27 * 1.6, 1) * inner * lerp(1, smoothstep(0.75, 0.25, blow.y / big), m * (1 - head * 0.5));
+warp_279=`    float2 s0 = thrown(b * float2(-1, 1), float2(1.25, 0.85) * big, age * 0.9, 1, float3(0, 0, 1));
+warp_280=`    float2 s1 = thrown(b + float2(0.25, 0), float2(0.95, 1.05) * big, age * 1.15 - 0.12, 0, float3(0, 1, 0));
+warp_281=`    s0 = over(s0, s1);
+warp_282=`    s0 = over(s0, thrown(b, float2(1.05, 1.50) * big, age, 1, float3(0, 1, 0)));
+warp_283=`    s0.x *= hard;
+warp_284=`    // She rides over it: her deck and masts stay in front.
+warp_285=`    float rides = 1 - 0.92 * w * smoothstep(-0.36, -0.20, v.y) * (1 - head);
+warp_286=`    // Where the ship cuts the sea and where he stands in it, water flies all the time.
+warp_287=`    float2 at2 = float2(q14, q15) + turned(float2(0.66, -0.36), -q17) * q16;
+warp_288=`    float beat1 = frac(q1 * 0.62), beat2 = frac(q1 * 0.62 + 0.5);
+warp_289=`    float2 s4, s5;
+warp_290=`    if (head < 0.5) {
+warp_291=`      b = p - float2(at2.x, line0 - 0.10);
+warp_292=`      s4 = over(thrown(b, float2(0.55, 0.50) * q16, beat1 * 1.6, 2, float3(0, 0, 1)) * float2(1 - beat1, 1), thrown(b * float2(-1, 1), float2(0.60, 0.42) * q16, beat2 * 1.6, 1, float3(0, 0, 1)) * float2(1 - beat2, 1));
+warp_293=`      b = p - float2(q10 - side * 0.25 * q12, line0 - 0.12);
+warp_294=`      s5 = over(thrown(b, float2(0.95, 0.42) * q12, beat2 * 1.6, 1, float3(0, 0, 1)) * float2(1 - beat2, 1), thrown(b * float2(-1, 1), float2(0.8, 0.36) * q12, beat1 * 1.6, 0, float3(0, 1, 0)) * float2(1 - beat1, 1));
+warp_295=`      s4 = over(s4, s5);
+warp_296=`    } else {
+warp_297=`      b = p - float2(q14 + 0.55 * q16, -1.10);
+warp_298=`      s4 = over(thrown(b, float2(1.1, 1.05), beat1 * 1.6, 2, float3(0, 0, 1)) * float2(1 - beat1, 1), thrown(b * float2(-1, 1), float2(1.2, 0.85), beat2 * 1.6, 1, float3(0, 0, 1)) * float2(1 - beat2, 1));
+warp_299=`    }
+warp_300=`    s0 = over(s0, s4);
+warp_301=`    s0.x *= rides;
+warp_302=`    float grain = 0.55 + 0.9 * tex2D(sampler_noise_hq, float2(p.x * 1.3 + 0.2 * n2.x, p.y * 0.4 - q1 * 0.35)).x * tex2D(sampler_noise_hq, float2(p.x * 3.7, p.y * 1.1 - q1 * 0.8)).y * 2;
+warp_303=`    float3 foam = float3(0.44, 0.80, 0.76) * (0.03 + 1.25 * s0.y * s0.y * lerp(1, grain, 0.35)) * (0.86 + 0.10 * q3 + 0.28 * q20 + 0.30 * gleam);
+warp_304=`    c = lerp(c, foam, s0.x * 0.96);
+warp_305=`    solid = lerp(solid, 1, s0.x);
+warp_306=`    // His stroke drives a wave at the ship: it rises where the blow fell, curls over and runs on, to both sides from the front.
+warp_307=`    if (head < 0.5 && age > 0.25 && age < 2.2) {
+warp_308=`      float run = (both > 0.5 ? which : -1) * (0.15 + 0.75 * age);
+warp_309=`      float rise = smoothstep(0.25, 0.65, age) * smoothstep(2.2, 1.4, age) * min(q27 * 1.5, 1.2);
+warp_310=`      float2 k = float2((blow.x - run) * (both > 0.5 ? -which : 1) / 1.10, (blow.y + 0.06) / (0.78 * rise + 0.01));
+warp_311=`      if (abs(k.x) < 1 && k.y > 0 && k.y < 1) {
+warp_312=`        float3 a = strip(float2(k.x * 0.5 + 0.5, 1 - k.y) + (n2.xy - 0.5) * 0.03, 2);
+warp_313=`        float3 wave = float3(0.004, 0.040, 0.040) + float3(0.02, 0.20, 0.17) * k.y + float3(0.44, 0.80, 0.76) * a.x * (0.12 + 0.50 * a.x) * (0.86 + 0.10 * q3 + 0.30 * q20);
+warp_314=`        a.y *= inner * rides;
+warp_315=`        c = lerp(c, wave, a.y * 0.96);
+warp_316=`        solid = lerp(solid, 0.8, a.y);
+warp_317=`      }
+warp_318=`    }
+warp_319=`  }
+warp_320=`
+warp_321=`  // Waves in front, each nearer and darker.
+warp_322=`  if (head < 0.5) for (int i = 0; i < 3; i++) {
+warp_323=`    float z = 1 + i;
+warp_324=`    float2 wn = tex2D(sampler_noise_hq, float2(p.x * (0.20 / z) + q1 * (0.030 + 0.02 * i) + i * 0.37 + q19 * 0.03 * z, 0.13 * i + q1 * 0.008)).xy;
+warp_325=`    float crest = q26 - 0.09 * z * z * 0.75 - 0.05 + hill * (0.7 - 0.25 * i) + (0.05 + 0.035 * i + 0.05 * q18) * sin(p.x * (2.4 / z) + q1 * (1.0 + 0.25 * i) + i * 2.0) + (wn.x - 0.5) * (0.18 + 0.08 * i) + 0.05 * (waves(float2(p.x * 0.5 / z + q1 * (0.03 + 0.02 * i) + i * 0.3, 0.3 + 0.2 * i)) - 0.3);
+warp_326=`    float d = p.y - crest;
+warp_327=`    if (d < 0) {
+warp_328=`      float fm = waves(float2(p.x * 0.34 / z + q1 * (0.03 + 0.02 * i) + i * 0.37 + wn.y * 0.05, -d * 0.62 / z + i * 0.31 + (wn.x - 0.5) * 0.15));
+warp_329=`      float top = exp(d * 9 / z);
+warp_330=`      float3 water = float3(0.001, 0.010, 0.011) + float3(0.13, 0.52, 0.46) * fm * (0.12 + fm) * (0.12 + 0.85 * top) * (0.60 + 0.4 * q3 + 1.5 * q20);
+warp_331=`      water += float3(0.30, 0.75, 0.68) * top * fm * (gleam * 0.8 * exp(-abs(blow.x) * 1.8));
+warp_332=`      c = lerp(c, water, open > 0.5 ? 0.50 : 0.94);
+warp_333=`      solid = 0.6;
+warp_334=`    }
+warp_335=`  }
+warp_336=`
+warp_337=`  // Drops torn loose when it hits.
+warp_338=`  float burst = max(gleam * 1.1, max(q28 * (1 - q28) * 3, min(q18, 1) * 0.5) * (1 - open));
+warp_339=`  if (burst > 0.03) for (int j = 0; j < 3; j++) {
+warp_340=`    float2 q = (p + look * 4 * (1 + j)) * (4.0 + 3.0 * j) + float2(-q1 * 0.4, q1 * (0.9 - 2.6 * burst));
+warp_341=`    float2 cell = floor(q);
+warp_342=`    float4 h = frac(sin(float4(dot(cell, float2(127.1, 311.7)), dot(cell, float2(269.5, 183.3)), dot(cell, float2(419.2, 371.9)), dot(cell, float2(57.3, 91.7)))) * 43758.5453);
+warp_343=`    float2 o = frac(q) - 0.25 - 0.5 * h.xy;
+warp_344=`    float drop = step(1 - 0.55 * burst, h.z) * smoothstep(0.050 + 0.05 * h.w, 0.02, length(o * float2(1.6, 0.8)));
+warp_345=`    c = lerp(c, lerp(float3(0.45, 0.82, 0.76), float3(0.25, 0.95, 0.42), step(0.01, q28)), drop * 0.8);
+warp_346=`  }
+warp_347=`
+warp_348=`  float stay = solid * 0.10 + (1 - solid) * 0.80;
+warp_349=`  ret = saturate(lerp(c, max(c, light), stay) * lerp(0.6, 1, q31));
+warp_350=`}
 comp_1=`shader_body
 comp_2=`{
 comp_3=`  float asp = texsize.x * texsize.w;
 comp_4=`  float2 d = uv - float2(0.5 + q10 * 0.35 / asp, 0.5 - q11 * 0.35);
 comp_5=`  float2 u = uv;
 comp_6=`  u.x += sin(uv.y * 26 + q1 * 3.2) * 0.0009;
-comp_7=`  float r = length(d * float2(asp, 1));
-comp_8=`  // His roar rolls out through the picture.
-comp_9=`  u += d / (r + 0.05) * sin(r * 30 - q1 * 12) * exp(-r * 2.2) * (0.0007 + 0.0018 * saturate(q7 - 0.6) + 0.006 * q20 * step(0.5, q21));
-comp_10=`  float2 s = d * (0.002 + 0.006 * q3 + 0.008 * q20);
-comp_11=`  float3 c;
-comp_12=`  c.x = tex2D(sampler_main, u + s).x;
-comp_13=`  c.y = tex2D(sampler_main, u).y;
-comp_14=`  c.z = tex2D(sampler_main, u - s).z;
-comp_15=`  float3 b = GetBlur1(uv) * 0.18 + GetBlur2(uv) * 0.30 + GetBlur3(uv) * (0.20 + 0.20 * q3);
-comp_16=`  c += b * b * 1.9 + b * 0.08;
-comp_17=`  // Rain, in two depths.
-comp_18=`  float2 r1 = float2(uv.x * 2.6 + uv.y * 0.32 + q19 * 0.05, uv.y * 0.10 - q1 * 0.42);
-comp_19=`  float rain = pow(saturate(tex2D(sampler_noise_hq, r1).x * 1.35 - 0.38), 6) + 0.6 * pow(saturate(tex2D(sampler_noise_hq, r1 * 1.9 + 0.3).y * 1.35 - 0.38), 6);
-comp_20=`  c += float3(0.45, 0.80, 0.74) * rain * (0.08 + 0.30 * q20);
-comp_21=`  float2 vg = (uv - 0.5) * 2;
-comp_22=`  c *= 1 - 0.45 * pow(saturate(dot(vg, vg) * 0.55), 1.5);
-comp_23=`  c = pow(max(c - 0.006, 0), 0.82) * 1.5 * q31;
-comp_24=`  c += (tex2D(sampler_noise_hq, uv * float2(3.1, 1.9) + rand_frame.xy).x - 0.5) * 0.014;
-comp_25=`  ret = saturate(c / (0.82 + 0.30 * c));
-comp_26=`}
+comp_7=`  float shine = 0;
+comp_8=`  // Spray hits the lens: drops that bend the picture, slide down and dry.
+comp_9=`  float wet = step(0.5, q21) * saturate(q27 * 1.1) * smoothstep(0.10, 0.25, q4) * smoothstep(1.9, 0.5, q4);
+comp_10=`  if (wet > 0.01) for (int j = 0; j < 2; j++) {
+comp_11=`    float2 g = uv * float2(asp, 1) * (5.0 + 5.0 * j) + float2(0, -q4 * (0.25 + 0.2 * j)) + (q1 - q4) * 9.7;
+comp_12=`    float2 cell = floor(g);
+comp_13=`    float4 h = frac(sin(float4(dot(cell, float2(127.1, 311.7)), dot(cell, float2(269.5, 183.3)), dot(cell, float2(419.2, 371.9)), dot(cell, float2(57.3, 91.7)))) * 43758.5453);
+comp_14=`    float2 o = (frac(g) - 0.3 - 0.4 * h.xy) * float2(1, 0.75);
+comp_15=`    float size = (0.08 + 0.16 * h.w) * step(h.z, 0.55 * wet);
+comp_16=`    float in1 = smoothstep(size, size * 0.6, length(o)) * step(0.001, size);
+comp_17=`    u -= o * in1 * 0.16 / (1 + j);
+comp_18=`    shine += in1 * smoothstep(size * 0.2, size, length(o)) * saturate(-o.y / (size + 0.001) + 0.2) * 0.10;
+comp_19=`  }
+comp_20=`  // The hardest blows throw a whole sheet of water over it.
+comp_21=`  float sheet = step(0.5, q21) * saturate(q27 * 2 - 1.75) * smoothstep(0.20, 0.36, q4) * smoothstep(1.25, 0.45, q4);
+comp_22=`  float2 ripple = tex2D(sampler_noise_hq, float2(uv.x * 0.9, uv.y * 0.22 - q4 * 0.55)).xy - 0.5;
+comp_23=`  u += ripple * float2(0.06, 0.03) * sheet;
+comp_24=`  shine += sheet * (0.05 + 0.5 * saturate(ripple.x * 2.2 - 0.25));
+comp_25=`  float r = length(d * float2(asp, 1));
+comp_26=`  // His roar rolls out through the picture.
+comp_27=`  u += d / (r + 0.05) * sin(r * 30 - q1 * 12) * exp(-r * 2.2) * (0.0007 + 0.0018 * saturate(q7 - 0.6) + 0.006 * q20 * step(0.5, q21));
+comp_28=`  float2 s = d * (0.002 + 0.006 * q3 + 0.008 * q20);
+comp_29=`  float3 c;
+comp_30=`  c.x = tex2D(sampler_main, u + s).x;
+comp_31=`  c.y = tex2D(sampler_main, u).y;
+comp_32=`  c.z = tex2D(sampler_main, u - s).z;
+comp_33=`  float3 b = GetBlur1(uv) * 0.18 + GetBlur2(uv) * 0.30 + GetBlur3(uv) * (0.20 + 0.20 * q3);
+comp_34=`  c += b * b * 1.9 + b * 0.08;
+comp_35=`  c += float3(0.35, 0.72, 0.66) * shine;
+comp_36=`  // Rain, in two depths.
+comp_37=`  float2 r1 = float2(uv.x * 2.6 + uv.y * 0.32 + q19 * 0.05, uv.y * 0.10 - q1 * 0.42);
+comp_38=`  float rain = pow(saturate(tex2D(sampler_noise_hq, r1).x * 1.35 - 0.38), 6) + 0.6 * pow(saturate(tex2D(sampler_noise_hq, r1 * 1.9 + 0.3).y * 1.35 - 0.38), 6);
+comp_39=`  c += float3(0.45, 0.80, 0.74) * rain * (0.08 + 0.30 * q20);
+comp_40=`  float2 vg = (uv - 0.5) * 2;
+comp_41=`  c *= 1 - 0.45 * pow(saturate(dot(vg, vg) * 0.55), 1.5);
+comp_42=`  c = pow(max(c - 0.006, 0), 0.82) * 1.5 * q31;
+comp_43=`  c += (tex2D(sampler_noise_hq, uv * float2(3.1, 1.9) + rand_frame.xy).x - 0.5) * 0.014;
+comp_44=`  ret = saturate(c / (0.82 + 0.30 * c));
+comp_45=`}
